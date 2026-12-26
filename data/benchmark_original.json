@@ -1,0 +1,849 @@
+[
+ {
+  "id": "C001",
+  "category": "threat_reasoning",
+  "question": "Which attack patterns are related to Network Denial of Service?",
+  "expected_answer": "NetworkDenialOfService is an attack pattern. DirectNetworkFlood and ReflectionAmplification are subtechniques of NetworkDenialOfService.",
+  "expected_evidence": [
+   "NetworkDenialOfService type AttackPattern",
+   "DirectNetworkFlood type AttackPattern",
+   "ReflectionAmplification type AttackPattern",
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "ReflectionAmplification subtechnique-of NetworkDenialOfService"
+  ]
+ },
+ {
+  "id": "C002",
+  "category": "threat_reasoning",
+  "question": "Which malware uses Endpoint Denial of Service?",
+  "expected_answer": "ZxShell and OnionDuke use Endpoint Denial of Service.",
+  "expected_evidence": [
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService"
+  ]
+ },
+ {
+  "id": "C003",
+  "category": "threat_reasoning",
+  "question": "Which intrusion sets use DoS-related techniques?",
+  "expected_answer": "APT28 uses Network Denial of Service, while SandwormTeam uses Endpoint Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "SandwormTeam uses EndpointDenialOfService"
+  ]
+ },
+ {
+  "id": "C004",
+  "category": "threat_reasoning",
+  "question": "Which attack patterns impact network assets?",
+  "expected_answer": "All DoS-related attack patterns impact Server assets: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkDenialOfService impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server"
+  ]
+ },
+ {
+  "id": "C005",
+  "category": "threat_reasoning",
+  "question": "Which external references cite Reflection Amplification?",
+  "expected_answer": "Reflection Amplification is cited by CiscoDoSdetectNetflow, CloudflareMemcrashedFeb2018, CloudflareNTPamplificationDoS, CloudflareDNSamplificationDoS, CloudflareReflectionDoSMay2017, ArborAnnualDoSreportJan2018, and CERT-EUDDoSMarch2017.",
+  "expected_evidence": [
+   "ReflectionAmplification referenced-by CiscoDoSdetectNetflow",
+   "ReflectionAmplification referenced-by CloudflareMemcrashedFeb2018",
+   "ReflectionAmplification referenced-by CloudflareNTPamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareDNSamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareReflectionDoSMay2017",
+   "ReflectionAmplification referenced-by ArborAnnualDoSreportJan2018",
+   "ReflectionAmplification referenced-by CERT-EUDDoSMarch2017"
+  ]
+ },
+ {
+  "id": "C006",
+  "category": "detection",
+  "question": "Which data components can detect Direct Network Flood?",
+  "expected_answer": "Direct Network Flood can be detected by NetworkTrafficFlow and HostStatus.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects DirectNetworkFlood",
+   "HostStatus detects DirectNetworkFlood"
+  ]
+ },
+ {
+  "id": "C007",
+  "category": "detection",
+  "question": "Which data components detect Network Denial of Service?",
+  "expected_answer": "Network Denial of Service can be detected by NetworkTrafficFlow and HostStatus.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "HostStatus detects NetworkDenialOfService"
+  ]
+ },
+ {
+  "id": "C008",
+  "category": "detection",
+  "question": "Which data sources are useful to detect application exhaustion attacks?",
+  "expected_answer": "Application exhaustion attacks can be detected using NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects ApplicationExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationExhaustionFlood",
+   "HostStatus detects ApplicationExhaustionFlood",
+   "ApplicationLogContent detects ApplicationExhaustionFlood"
+  ]
+ },
+ {
+  "id": "C009",
+  "category": "detection",
+  "question": "Which data components can detect Service Exhaustion Flood?",
+  "expected_answer": "ApplicationLogContent, NetworkTrafficFlow, NetworkTrafficContent, and HostStatus can all detect Service Exhaustion Flood.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkTrafficFlow detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "HostStatus detects ServiceExhaustionFlood"
+  ]
+ },
+ {
+  "id": "C010",
+  "category": "detection",
+  "question": "Which monitoring data can reveal abnormal network traffic?",
+  "expected_answer": "NetworkTrafficFlow and NetworkTrafficContent are the main monitoring data components for detecting abnormal network traffic associated with DoS attack patterns.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects DirectNetworkFlood",
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficContent detects ServiceExhaustionFlood"
+  ]
+ },
+ {
+  "id": "C011",
+  "category": "mitigation",
+  "question": "Which mitigations are available for Reflection Amplification?",
+  "expected_answer": "FilterNetworkTraffic mitigates Reflection Amplification.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ReflectionAmplification"
+  ]
+ },
+ {
+  "id": "C012",
+  "category": "mitigation",
+  "question": "Which course of action mitigates Network Denial of Service?",
+  "expected_answer": "FilterNetworkTraffic is the course of action that mitigates Network Denial of Service.",
+  "expected_evidence": [
+   "FilterNetworkTraffic type CourseOfAction",
+   "FilterNetworkTraffic mitigates NetworkDenialOfService"
+  ]
+ },
+ {
+  "id": "C013",
+  "category": "mitigation",
+  "question": "How can Service Exhaustion Flood be mitigated?",
+  "expected_answer": "Service Exhaustion Flood can be mitigated by FilterNetworkTraffic.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood"
+  ]
+ },
+ {
+  "id": "C014",
+  "category": "mitigation",
+  "question": "Which defenses can reduce the impact of Direct Network Flood?",
+  "expected_answer": "FilterNetworkTraffic can reduce the impact of Direct Network Flood.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates DirectNetworkFlood"
+  ]
+ },
+ {
+  "id": "C015",
+  "category": "multi_hop",
+  "question": "Which LAN contains assets that may be impacted by Network Denial of Service?",
+  "expected_answer": "LAN1 contains server assets that may be impacted by Network Denial of Service, including DNSServer, SMTPServer1, and POP3Server1. These devices are subclasses of Server, and NetworkDenialOfService impacts Server.",
+  "expected_evidence": [
+   "NetworkDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server"
+  ]
+ },
+ {
+  "id": "C016",
+  "category": "threat_reasoning",
+  "question": "Which malware uses Network Denial of Service?",
+  "expected_answer": "NKAbuse and Lucifer use Network Denial of Service.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService"
+  ]
+ },
+ {
+  "id": "C017",
+  "category": "threat_reasoning",
+  "question": "Which intrusion set uses Network Denial of Service?",
+  "expected_answer": "APT28 is the intrusion set that uses Network Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "APT28 type IntrusionSet"
+  ]
+ },
+ {
+  "id": "C018",
+  "category": "threat_reasoning",
+  "question": "Which attack patterns are subtechniques of Endpoint Denial of Service?",
+  "expected_answer": "OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation are subtechniques of Endpoint Denial of Service.",
+  "expected_evidence": [
+   "OSExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "ServiceExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "ApplicationExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "ApplicationorSystemExploitation subtechnique-of EndpointDenialOfService"
+  ]
+ },
+ {
+  "id": "C019",
+  "category": "threat_reasoning",
+  "question": "Which attack patterns are subtechniques of Network Denial of Service?",
+  "expected_answer": "DirectNetworkFlood and ReflectionAmplification are subtechniques of Network Denial of Service.",
+  "expected_evidence": [
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "ReflectionAmplification subtechnique-of NetworkDenialOfService"
+  ]
+ },
+ {
+  "id": "C020",
+  "category": "threat_reasoning",
+  "question": "Which malware uses Application or System Exploitation?",
+  "expected_answer": "Industroyer is the malware that uses Application or System Exploitation.",
+  "expected_evidence": [
+   "Industroyer uses ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C021",
+  "category": "threat_reasoning",
+  "question": "Which intrusion sets use Network Denial of Service?",
+  "expected_answer": "APT28 is the intrusion set that uses Network Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService"
+  ]
+ },
+ {
+  "id": "C022",
+  "category": "threat_reasoning",
+  "question": "Which attack patterns impact Server?",
+  "expected_answer": "All attack patterns in the knowledge graph impact Server: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkDenialOfService impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server"
+  ]
+ },
+ {
+  "id": "C023",
+  "category": "threat_reasoning",
+  "question": "Which attack patterns reference the CERT-EU DDoS report?",
+  "expected_answer": "NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation all reference the CERT-EU DDoS March 2017 report.",
+  "expected_evidence": [
+   "NetworkDenialOfService referenced-by CERT-EUDDoSMarch2017",
+   "DirectNetworkFlood referenced-by CERT-EUDDoSMarch2017",
+   "ReflectionAmplification referenced-by CERT-EUDDoSMarch2017",
+   "OSExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ServiceExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ApplicationExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ApplicationorSystemExploitation referenced-by CERT-EUDDoSMarch2017"
+  ]
+ },
+ {
+  "id": "C024",
+  "category": "threat_reasoning",
+  "question": "Which malware can perform DoS attacks?",
+  "expected_answer": "NKAbuse, Lucifer, ZxShell, OnionDuke, and Industroyer are all malware that can perform DoS-related attacks.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService",
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "Industroyer uses ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C025",
+  "category": "threat_reasoning",
+  "question": "What is OSExhaustionFlood a subtechnique of, and what does it impact?",
+  "expected_answer": "OSExhaustionFlood is a subtechnique of EndpointDenialOfService and impacts Server.",
+  "expected_evidence": [
+   "OSExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "OSExhaustionFlood impacts Server"
+  ]
+ },
+ {
+  "id": "C026",
+  "category": "threat_reasoning",
+  "question": "Which attack pattern does APT28 use?",
+  "expected_answer": "APT28 uses Network Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService"
+  ]
+ },
+ {
+  "id": "C027",
+  "category": "threat_reasoning",
+  "question": "Which attack patterns are referenced by Cisco DoS detect Netflow?",
+  "expected_answer": "NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, OSExhaustionFlood, ServiceExhaustionFlood, and ApplicationExhaustionFlood are all referenced by CiscoDoSdetectNetflow.",
+  "expected_evidence": [
+   "NetworkDenialOfService referenced-by CiscoDoSdetectNetflow",
+   "DirectNetworkFlood referenced-by CiscoDoSdetectNetflow",
+   "ReflectionAmplification referenced-by CiscoDoSdetectNetflow",
+   "OSExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "ServiceExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "ApplicationExhaustionFlood referenced-by CiscoDoSdetectNetflow"
+  ]
+ },
+ {
+  "id": "C028",
+  "category": "threat_reasoning",
+  "question": "Which malware uses Direct Network Flood?",
+  "expected_answer": "There is no malware directly linked to Direct Network Flood in the knowledge graph. Direct Network Flood is a subtechnique of Network Denial of Service, which is used by NKAbuse and Lucifer.",
+  "expected_evidence": [
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService"
+  ]
+ },
+ {
+  "id": "C029",
+  "category": "threat_reasoning",
+  "question": "Which intrusion set uses Endpoint Denial of Service?",
+  "expected_answer": "SandwormTeam is the intrusion set that uses Endpoint Denial of Service.",
+  "expected_evidence": [
+   "SandwormTeam uses EndpointDenialOfService"
+  ]
+ },
+ {
+  "id": "C030",
+  "category": "threat_reasoning",
+  "question": "Which attack patterns have Availability as impact type?",
+  "expected_answer": "All attack patterns in the knowledge graph have Availability as impact type: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkDenialOfService impact-type Availability",
+   "DirectNetworkFlood impact-type Availability",
+   "ReflectionAmplification impact-type Availability",
+   "EndpointDenialOfService impact-type Availability",
+   "OSExhaustionFlood impact-type Availability",
+   "ServiceExhaustionFlood impact-type Availability",
+   "ApplicationExhaustionFlood impact-type Availability",
+   "ApplicationorSystemExploitation impact-type Availability"
+  ]
+ },
+ {
+  "id": "C031",
+  "category": "detection",
+  "question": "Which data components can detect OS Exhaustion Flood?",
+  "expected_answer": "OSExhaustionFlood can be detected by NetworkTrafficContent, NetworkTrafficFlow, and HostStatus.",
+  "expected_evidence": [
+   "NetworkTrafficContent detects OSExhaustionFlood",
+   "NetworkTrafficFlow detects OSExhaustionFlood",
+   "HostStatus detects OSExhaustionFlood"
+  ]
+ },
+ {
+  "id": "C032",
+  "category": "detection",
+  "question": "Which data components detect Endpoint Denial of Service?",
+  "expected_answer": "NetworkTrafficFlow, NetworkTrafficContent, and HostStatus can detect Endpoint Denial of Service.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects EndpointDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "HostStatus detects EndpointDenialOfService"
+  ]
+ },
+ {
+  "id": "C033",
+  "category": "detection",
+  "question": "Which data components can detect Application or System Exploitation?",
+  "expected_answer": "ApplicationLogContent, HostStatus, NetworkTrafficContent, and NetworkTrafficFlow can detect Application or System Exploitation.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ApplicationorSystemExploitation",
+   "HostStatus detects ApplicationorSystemExploitation",
+   "NetworkTrafficContent detects ApplicationorSystemExploitation",
+   "NetworkTrafficFlow detects ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C034",
+  "category": "detection",
+  "question": "What data sources are available for detecting Reflection Amplification?",
+  "expected_answer": "NetworkTrafficFlow and HostStatus can detect Reflection Amplification.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects ReflectionAmplification",
+   "HostStatus detects ReflectionAmplification"
+  ]
+ },
+ {
+  "id": "C035",
+  "category": "detection",
+  "question": "Which data components represent network traffic?",
+  "expected_answer": "NetworkTrafficFlow and NetworkTrafficContent are the data components that represent network traffic.",
+  "expected_evidence": [
+   "NetworkTrafficFlow type DataComponent",
+   "NetworkTrafficContent type DataComponent"
+  ]
+ },
+ {
+  "id": "C036",
+  "category": "detection",
+  "question": "Which attack patterns can be detected by ApplicationLogContent?",
+  "expected_answer": "ApplicationLogContent detects ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "ApplicationLogContent detects ApplicationExhaustionFlood",
+   "ApplicationLogContent detects ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C037",
+  "category": "detection",
+  "question": "Which attack patterns can be detected by HostStatus?",
+  "expected_answer": "HostStatus detects NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "HostStatus detects NetworkDenialOfService",
+   "HostStatus detects DirectNetworkFlood",
+   "HostStatus detects ReflectionAmplification",
+   "HostStatus detects EndpointDenialOfService",
+   "HostStatus detects OSExhaustionFlood",
+   "HostStatus detects ServiceExhaustionFlood",
+   "HostStatus detects ApplicationExhaustionFlood",
+   "HostStatus detects ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C038",
+  "category": "detection",
+  "question": "Which data components detect Service Exhaustion Flood?",
+  "expected_answer": "ApplicationLogContent, NetworkTrafficContent, NetworkTrafficFlow, and HostStatus detect Service Exhaustion Flood.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "NetworkTrafficFlow detects ServiceExhaustionFlood",
+   "HostStatus detects ServiceExhaustionFlood"
+  ]
+ },
+ {
+  "id": "C039",
+  "category": "detection",
+  "question": "Which attack patterns can be detected by NetworkTrafficContent?",
+  "expected_answer": "NetworkTrafficContent detects EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficContent detects OSExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C040",
+  "category": "detection",
+  "question": "How many data components are available in the knowledge graph?",
+  "expected_answer": "There are 4 data components in the knowledge graph: NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent.",
+  "expected_evidence": [
+   "NetworkTrafficFlow type DataComponent",
+   "NetworkTrafficContent type DataComponent",
+   "HostStatus type DataComponent",
+   "ApplicationLogContent type DataComponent"
+  ]
+ },
+ {
+  "id": "C041",
+  "category": "mitigation",
+  "question": "Which attack patterns can be mitigated by FilterNetworkTraffic?",
+  "expected_answer": "FilterNetworkTraffic mitigates NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates DirectNetworkFlood",
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "FilterNetworkTraffic mitigates OSExhaustionFlood",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C042",
+  "category": "mitigation",
+  "question": "How can OS Exhaustion Flood be mitigated?",
+  "expected_answer": "OS Exhaustion Flood can be mitigated by FilterNetworkTraffic.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates OSExhaustionFlood"
+  ]
+ },
+ {
+  "id": "C043",
+  "category": "mitigation",
+  "question": "Which defenses are available against Endpoint Denial of Service?",
+  "expected_answer": "FilterNetworkTraffic is the defense available against Endpoint Denial of Service.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates EndpointDenialOfService"
+  ]
+ },
+ {
+  "id": "C044",
+  "category": "mitigation",
+  "question": "How can Application Exhaustion Flood be mitigated?",
+  "expected_answer": "Application Exhaustion Flood can be mitigated by FilterNetworkTraffic.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood"
+  ]
+ },
+ {
+  "id": "C045",
+  "category": "mitigation",
+  "question": "Which course of action mitigates Application or System Exploitation?",
+  "expected_answer": "FilterNetworkTraffic is the course of action that mitigates Application or System Exploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C046",
+  "category": "mitigation",
+  "question": "What mitigations exist for Direct Network Flood?",
+  "expected_answer": "FilterNetworkTraffic mitigates Direct Network Flood.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates DirectNetworkFlood"
+  ]
+ },
+ {
+  "id": "C047",
+  "category": "mitigation",
+  "question": "Which courses of action are in the knowledge graph?",
+  "expected_answer": "FilterNetworkTraffic is the only course of action defined in the knowledge graph.",
+  "expected_evidence": [
+   "FilterNetworkTraffic type CourseOfAction"
+  ]
+ },
+ {
+  "id": "C048",
+  "category": "mitigation",
+  "question": "Can FilterNetworkTraffic mitigate Reflection Amplification and Service Exhaustion Flood?",
+  "expected_answer": "Yes, FilterNetworkTraffic mitigates both Reflection Amplification and Service Exhaustion Flood.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood"
+  ]
+ },
+ {
+  "id": "C049",
+  "category": "mitigation",
+  "question": "Which attack patterns are mitigated by FilterNetworkTraffic?",
+  "expected_answer": "FilterNetworkTraffic mitigates all DoS attack patterns: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates DirectNetworkFlood",
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "FilterNetworkTraffic mitigates OSExhaustionFlood",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C050",
+  "category": "mitigation",
+  "question": "How can Application or System Exploitation be defended against?",
+  "expected_answer": "FilterNetworkTraffic is the defense against Application or System Exploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ]
+ },
+ {
+  "id": "C051",
+  "category": "network_topology",
+  "question": "Which devices are contained in LAN1?",
+  "expected_answer": "LAN1 contains POP3Server1, DNSServer, SMTPServer1, and Router1.",
+  "expected_evidence": [
+   "LAN1 contains POP3Server1",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains Router1"
+  ]
+ },
+ {
+  "id": "C052",
+  "category": "network_topology",
+  "question": "Which devices are contained in LAN2?",
+  "expected_answer": "LAN2 contains WirelessAP, Laptop1, Laptop2, Mobile, Firewall, and Desktop1.",
+  "expected_evidence": [
+   "LAN2 contains WirelessAP",
+   "LAN2 contains Laptop1",
+   "LAN2 contains Laptop2",
+   "LAN2 contains Mobile",
+   "LAN2 contains Firewall",
+   "LAN2 contains Desktop1"
+  ]
+ },
+ {
+  "id": "C053",
+  "category": "network_topology",
+  "question": "Which devices are in the Remote network?",
+  "expected_answer": "The Remote network contains VPNServer and Desktop2.",
+  "expected_evidence": [
+   "Remote contains VPNServer",
+   "Remote contains Desktop2"
+  ]
+ },
+ {
+  "id": "C054",
+  "category": "network_topology",
+  "question": "Which devices are connected to Router1 via wired connection?",
+  "expected_answer": "POP3Server1, DNSServer, and SMTPServer1 are connected to Router1 via wired connection.",
+  "expected_evidence": [
+   "POP3Server1 wired_connection Router1",
+   "DNSServer wired_connection Router1",
+   "SMTPServer1 wired_connection Router1"
+  ]
+ },
+ {
+  "id": "C055",
+  "category": "network_topology",
+  "question": "Which devices use wireless connection in the network?",
+  "expected_answer": "Laptop1, Laptop2, Desktop1, and Mobile use wireless connection to WirelessAP.",
+  "expected_evidence": [
+   "Laptop1 wireless_connection WirelessAP",
+   "Laptop2 wireless_connection WirelessAP",
+   "Desktop1 wireless_connection WirelessAP",
+   "Mobile wireless_connection WirelessAP"
+  ]
+ },
+ {
+  "id": "C056",
+  "category": "network_topology",
+  "question": "Which servers provide mail access to personal computers?",
+  "expected_answer": "POP3Server1 provides mail access to Laptop1, Laptop2, Desktop1, and Mobile.",
+  "expected_evidence": [
+   "POP3Server1 provide_mail_access Laptop1",
+   "POP3Server1 provide_mail_access Laptop2",
+   "POP3Server1 provide_mail_access Desktop1",
+   "POP3Server1 provide_mail_access Mobile"
+  ]
+ },
+ {
+  "id": "C057",
+  "category": "network_topology",
+  "question": "Which server provides VPN access?",
+  "expected_answer": "VPNServer provides VPN access to Desktop2, WirelessAP, and Router1.",
+  "expected_evidence": [
+   "VPNServer provides_vpn_access Desktop2",
+   "VPNServer provides_vpn_access WirelessAP",
+   "VPNServer provides_vpn_access Router1"
+  ]
+ },
+ {
+  "id": "C058",
+  "category": "network_topology",
+  "question": "Which device filters traffic in LAN2?",
+  "expected_answer": "Firewall filters traffic to Router1 and VPNServer.",
+  "expected_evidence": [
+   "Firewall filter_traffic Router1",
+   "Firewall filter_traffic VPNServer"
+  ]
+ },
+ {
+  "id": "C059",
+  "category": "network_topology",
+  "question": "Which DNS server resolves mail in the network?",
+  "expected_answer": "DNSServer resolves mail for SMTPServer1 and also validates its mail domains.",
+  "expected_evidence": [
+   "DNSServer resolves_mail SMTPServer1",
+   "DNSServer validates_mail_domains SMTPServer1"
+  ]
+ },
+ {
+  "id": "C060",
+  "category": "network_topology",
+  "question": "How many networks are defined in the knowledge graph?",
+  "expected_answer": "There are 3 networks defined: LAN1, LAN2, and the Remote network.",
+  "expected_evidence": [
+   "LAN1 type Network",
+   "LAN2 type Network",
+   "Remote type Network"
+  ]
+ },
+ {
+  "id": "C061",
+  "category": "multi_hop",
+  "question": "Which LAN contains assets that may be impacted by Endpoint Denial of Service?",
+  "expected_answer": "LAN1 contains server assets impacted by EndpointDenialOfService: DNSServer, SMTPServer1, and POP3Server1. These are subclasses of Server, and EndpointDenialOfService impacts Server.",
+  "expected_evidence": [
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server"
+  ]
+ },
+ {
+  "id": "C062",
+  "category": "multi_hop",
+  "question": "Which malware could affect devices in LAN1 through DoS techniques?",
+  "expected_answer": "NKAbuse and Lucifer use NetworkDenialOfService; ZxShell and OnionDuke use EndpointDenialOfService. Both attack patterns impact Server. LAN1 contains DNSServer, SMTPServer1, and POP3Server1, which are subclasses of Server.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "SMTPServer subClassOf Server"
+  ]
+ },
+ {
+  "id": "C063",
+  "category": "multi_hop",
+  "question": "Which intrusion sets could impact the DNS server through known attack patterns?",
+  "expected_answer": "APT28 uses NetworkDenialOfService and SandwormTeam uses EndpointDenialOfService. Both impact Server. DNSServer is a subclass of Server contained in LAN1.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "SandwormTeam uses EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "DNSServer subClassOf Server"
+  ]
+ },
+ {
+  "id": "C064",
+  "category": "multi_hop",
+  "question": "Which mitigations protect the SMTP server from known DoS threats?",
+  "expected_answer": "FilterNetworkTraffic mitigates all DoS attack patterns that impact Server. SMTPServer1 is a subclass of Server contained in LAN1, so FilterNetworkTraffic protects it.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains SMTPServer1",
+   "SMTPServer subClassOf Server"
+  ]
+ },
+ {
+  "id": "C065",
+  "category": "multi_hop",
+  "question": "Which data components could detect attacks targeting LAN1 assets?",
+  "expected_answer": "NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent detect DoS attacks that impact Server. LAN1 contains DNSServer, SMTPServer1, and POP3Server1, which are subclasses of Server.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "HostStatus detects NetworkDenialOfService",
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server",
+   "DNSServer subClassOf Server"
+  ]
+ },
+ {
+  "id": "C066",
+  "category": "multi_hop",
+  "question": "Which attack patterns may impact VPNServer?",
+  "expected_answer": "VPNServer is a server. All DoS attack patterns that impact Server may also impact VPNServer, including NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "VPNServer subClassOf Server",
+   "NetworkDenialOfService impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server"
+  ]
+ },
+ {
+  "id": "C067",
+  "category": "multi_hop",
+  "question": "Which intrusion sets could target the mail infrastructure?",
+  "expected_answer": "APT28 uses NetworkDenialOfService and SandwormTeam uses EndpointDenialOfService, both impacting Server. The mail infrastructure (SMTPServer1, POP3Server1) is in LAN1 and is a subclass of Server.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "SandwormTeam uses EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server"
+  ]
+ },
+ {
+  "id": "C068",
+  "category": "network_topology",
+  "question": "Which devices are contained in LAN2 and filtered by the Firewall?",
+  "expected_answer": "LAN2 contains WirelessAP, Laptop1, Laptop2, Mobile, Firewall, and Desktop1. The Firewall filters traffic to Router1 and VPNServer.",
+  "expected_evidence": [
+   "LAN2 contains WirelessAP",
+   "LAN2 contains Laptop1",
+   "LAN2 contains Laptop2",
+   "LAN2 contains Mobile",
+   "LAN2 contains Firewall",
+   "LAN2 contains Desktop1",
+   "Firewall filter_traffic Router1",
+   "Firewall filter_traffic VPNServer"
+  ]
+ },
+ {
+  "id": "C069",
+  "category": "multi_hop",
+  "question": "Which malware uses techniques that impact servers present in LAN1?",
+  "expected_answer": "NKAbuse and Lucifer use NetworkDenialOfService; ZxShell and OnionDuke use EndpointDenialOfService. Both impact Server. LAN1 contains DNSServer, SMTPServer1, and POP3Server1, which are subclasses of Server.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService",
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "POP3Server subClassOf Server",
+   "SMTPServer subClassOf Server"
+  ]
+ },
+ {
+  "id": "C070",
+  "category": "multi_hop",
+  "question": "Which detection components could identify attacks on the POP3 server?",
+  "expected_answer": "POP3Server1 is a subclass of Server in LAN1. NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent detect DoS attacks that impact Server, so they could identify attacks on POP3Server1.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "HostStatus detects NetworkDenialOfService",
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains POP3Server1",
+   "POP3Server subClassOf Server"
+  ]
+ }
+]

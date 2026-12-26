@@ -1,0 +1,3293 @@
+[
+ {
+  "id": "X-A001L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques are connected to network DoS?",
+  "answerable": true,
+  "expected_answer": "NetworkDenialOfService is an attack pattern. DirectNetworkFlood and ReflectionAmplification are subtechniques of NetworkDenialOfService.",
+  "expected_evidence": [
+   "NetworkDenialOfService type AttackPattern",
+   "DirectNetworkFlood type AttackPattern",
+   "ReflectionAmplification type AttackPattern",
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "ReflectionAmplification subtechnique-of NetworkDenialOfService"
+  ],
+  "source_id": "C001",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A001S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "For Network Denial of Service, which related attack patterns does the knowledge base list?",
+  "answerable": true,
+  "expected_answer": "NetworkDenialOfService is an attack pattern. DirectNetworkFlood and ReflectionAmplification are subtechniques of NetworkDenialOfService.",
+  "expected_evidence": [
+   "NetworkDenialOfService type AttackPattern",
+   "DirectNetworkFlood type AttackPattern",
+   "ReflectionAmplification type AttackPattern",
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "ReflectionAmplification subtechnique-of NetworkDenialOfService"
+  ],
+  "source_id": "C001",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A002L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which malicious software employs endpoint DoS?",
+  "answerable": true,
+  "expected_answer": "ZxShell and OnionDuke use Endpoint Denial of Service.",
+  "expected_evidence": [
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService"
+  ],
+  "source_id": "C002",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A002S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Endpoint Denial of Service is used by which malware?",
+  "answerable": true,
+  "expected_answer": "ZxShell and OnionDuke use Endpoint Denial of Service.",
+  "expected_evidence": [
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService"
+  ],
+  "source_id": "C002",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A003L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which threat groups employ denial-of-service techniques?",
+  "answerable": true,
+  "expected_answer": "APT28 uses Network Denial of Service, while SandwormTeam uses Endpoint Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "SandwormTeam uses EndpointDenialOfService"
+  ],
+  "source_id": "C003",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A003S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which intrusion sets rely on DoS techniques?",
+  "answerable": true,
+  "expected_answer": "APT28 uses Network Denial of Service, while SandwormTeam uses Endpoint Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "SandwormTeam uses EndpointDenialOfService"
+  ],
+  "source_id": "C003",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A004L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques affect assets on the network?",
+  "answerable": true,
+  "expected_answer": "All DoS-related attack patterns impact Server assets: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkDenialOfService impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server"
+  ],
+  "source_id": "C004",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A004S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Network assets can be impacted by which attack patterns?",
+  "answerable": true,
+  "expected_answer": "All DoS-related attack patterns impact Server assets: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkDenialOfService impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server"
+  ],
+  "source_id": "C004",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A005L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which external sources mention Reflection Amplification?",
+  "answerable": true,
+  "expected_answer": "Reflection Amplification is cited by CiscoDoSdetectNetflow, CloudflareMemcrashedFeb2018, CloudflareNTPamplificationDoS, CloudflareDNSamplificationDoS, CloudflareReflectionDoSMay2017, ArborAnnualDoSreportJan2018, and CERT-EUDDoSMarch2017.",
+  "expected_evidence": [
+   "ReflectionAmplification referenced-by CiscoDoSdetectNetflow",
+   "ReflectionAmplification referenced-by CloudflareMemcrashedFeb2018",
+   "ReflectionAmplification referenced-by CloudflareNTPamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareDNSamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareReflectionDoSMay2017",
+   "ReflectionAmplification referenced-by ArborAnnualDoSreportJan2018",
+   "ReflectionAmplification referenced-by CERT-EUDDoSMarch2017"
+  ],
+  "source_id": "C005",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A005S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Reflection Amplification is cited in which external references?",
+  "answerable": true,
+  "expected_answer": "Reflection Amplification is cited by CiscoDoSdetectNetflow, CloudflareMemcrashedFeb2018, CloudflareNTPamplificationDoS, CloudflareDNSamplificationDoS, CloudflareReflectionDoSMay2017, ArborAnnualDoSreportJan2018, and CERT-EUDDoSMarch2017.",
+  "expected_evidence": [
+   "ReflectionAmplification referenced-by CiscoDoSdetectNetflow",
+   "ReflectionAmplification referenced-by CloudflareMemcrashedFeb2018",
+   "ReflectionAmplification referenced-by CloudflareNTPamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareDNSamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareReflectionDoSMay2017",
+   "ReflectionAmplification referenced-by ArborAnnualDoSreportJan2018",
+   "ReflectionAmplification referenced-by CERT-EUDDoSMarch2017"
+  ],
+  "source_id": "C005",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A006L",
+  "group": "A",
+  "category": "detection",
+  "question": "What data components are able to spot a direct network flood?",
+  "answerable": true,
+  "expected_answer": "Direct Network Flood can be detected by NetworkTrafficFlow and HostStatus.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects DirectNetworkFlood",
+   "HostStatus detects DirectNetworkFlood"
+  ],
+  "source_id": "C006",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A006S",
+  "group": "A",
+  "category": "detection",
+  "question": "If a Direct Network Flood happens, which data components would detect it?",
+  "answerable": true,
+  "expected_answer": "Direct Network Flood can be detected by NetworkTrafficFlow and HostStatus.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects DirectNetworkFlood",
+   "HostStatus detects DirectNetworkFlood"
+  ],
+  "source_id": "C006",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A007L",
+  "group": "A",
+  "category": "detection",
+  "question": "Which telemetry components identify network DoS attacks?",
+  "answerable": true,
+  "expected_answer": "Network Denial of Service can be detected by NetworkTrafficFlow and HostStatus.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "HostStatus detects NetworkDenialOfService"
+  ],
+  "source_id": "C007",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A007S",
+  "group": "A",
+  "category": "detection",
+  "question": "Network Denial of Service is detected by which data components?",
+  "answerable": true,
+  "expected_answer": "Network Denial of Service can be detected by NetworkTrafficFlow and HostStatus.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "HostStatus detects NetworkDenialOfService"
+  ],
+  "source_id": "C007",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A008L",
+  "group": "A",
+  "category": "detection",
+  "question": "What data sources help identify application exhaustion attacks?",
+  "answerable": true,
+  "expected_answer": "Application exhaustion attacks can be detected using NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects ApplicationExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationExhaustionFlood",
+   "HostStatus detects ApplicationExhaustionFlood",
+   "ApplicationLogContent detects ApplicationExhaustionFlood"
+  ],
+  "source_id": "C008",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A008S",
+  "group": "A",
+  "category": "detection",
+  "question": "To detect attacks that exhaust applications, which data sources would be useful?",
+  "answerable": true,
+  "expected_answer": "Application exhaustion attacks can be detected using NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects ApplicationExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationExhaustionFlood",
+   "HostStatus detects ApplicationExhaustionFlood",
+   "ApplicationLogContent detects ApplicationExhaustionFlood"
+  ],
+  "source_id": "C008",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A009L",
+  "group": "A",
+  "category": "detection",
+  "question": "What telemetry would let me catch a service exhaustion flood?",
+  "answerable": true,
+  "expected_answer": "ApplicationLogContent, NetworkTrafficFlow, NetworkTrafficContent, and HostStatus can all detect Service Exhaustion Flood.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkTrafficFlow detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "HostStatus detects ServiceExhaustionFlood"
+  ],
+  "source_id": "C009",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A009S",
+  "group": "A",
+  "category": "detection",
+  "question": "If someone floods our services to exhaust them, which data components could detect it?",
+  "answerable": true,
+  "expected_answer": "ApplicationLogContent, NetworkTrafficFlow, NetworkTrafficContent, and HostStatus can all detect Service Exhaustion Flood.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkTrafficFlow detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "HostStatus detects ServiceExhaustionFlood"
+  ],
+  "source_id": "C009",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A010L",
+  "group": "A",
+  "category": "detection",
+  "question": "What monitoring data could expose unusual network traffic?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow and NetworkTrafficContent are the main monitoring data components for detecting abnormal network traffic associated with DoS attack patterns.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects DirectNetworkFlood",
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficContent detects ServiceExhaustionFlood"
+  ],
+  "source_id": "C010",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A010S",
+  "group": "A",
+  "category": "detection",
+  "question": "Abnormal traffic on the network can be revealed by which monitoring data?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow and NetworkTrafficContent are the main monitoring data components for detecting abnormal network traffic associated with DoS attack patterns.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects DirectNetworkFlood",
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficContent detects ServiceExhaustionFlood"
+  ],
+  "source_id": "C010",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A011L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "What countermeasures exist against reflection amplification?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates Reflection Amplification.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ReflectionAmplification"
+  ],
+  "source_id": "C011",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A011S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "For Reflection Amplification, which mitigations are available?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates Reflection Amplification.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ReflectionAmplification"
+  ],
+  "source_id": "C011",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A012L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Which countermeasure mitigates network DoS?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the course of action that mitigates Network Denial of Service.",
+  "expected_evidence": [
+   "FilterNetworkTraffic type CourseOfAction",
+   "FilterNetworkTraffic mitigates NetworkDenialOfService"
+  ],
+  "source_id": "C012",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A012S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Network Denial of Service is mitigated by which course of action?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the course of action that mitigates Network Denial of Service.",
+  "expected_evidence": [
+   "FilterNetworkTraffic type CourseOfAction",
+   "FilterNetworkTraffic mitigates NetworkDenialOfService"
+  ],
+  "source_id": "C012",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A013L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "What can be done to mitigate a service exhaustion flood?",
+  "answerable": true,
+  "expected_answer": "Service Exhaustion Flood can be mitigated by FilterNetworkTraffic.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood"
+  ],
+  "source_id": "C013",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A013S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Which mitigation should we apply against Service Exhaustion Flood?",
+  "answerable": true,
+  "expected_answer": "Service Exhaustion Flood can be mitigated by FilterNetworkTraffic.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood"
+  ],
+  "source_id": "C013",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A014L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "What protections can lessen the effect of a direct network flood?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic can reduce the impact of Direct Network Flood.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates DirectNetworkFlood"
+  ],
+  "source_id": "C014",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A014S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "To reduce the impact of a Direct Network Flood, which defenses can be used?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic can reduce the impact of Direct Network Flood.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates DirectNetworkFlood"
+  ],
+  "source_id": "C014",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A015L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Which local network holds assets that network DoS could affect?",
+  "answerable": true,
+  "expected_answer": "LAN1 contains server assets that may be impacted by Network Denial of Service, including DNSServer, SMTPServer1, and POP3Server1. These devices are subclasses of Server, and NetworkDenialOfService impacts Server.",
+  "expected_evidence": [
+   "NetworkDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server"
+  ],
+  "source_id": "C015",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A015S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Network Denial of Service may impact assets located in which LAN?",
+  "answerable": true,
+  "expected_answer": "LAN1 contains server assets that may be impacted by Network Denial of Service, including DNSServer, SMTPServer1, and POP3Server1. These devices are subclasses of Server, and NetworkDenialOfService impacts Server.",
+  "expected_evidence": [
+   "NetworkDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server"
+  ],
+  "source_id": "C015",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A016L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which malicious software carries out network DoS?",
+  "answerable": true,
+  "expected_answer": "NKAbuse and Lucifer use Network Denial of Service.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService"
+  ],
+  "source_id": "C016",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A016S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Network Denial of Service is used by which malware?",
+  "answerable": true,
+  "expected_answer": "NKAbuse and Lucifer use Network Denial of Service.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService"
+  ],
+  "source_id": "C016",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A017L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which threat group employs network DoS?",
+  "answerable": true,
+  "expected_answer": "APT28 is the intrusion set that uses Network Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "APT28 type IntrusionSet"
+  ],
+  "source_id": "C017",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A017S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Network Denial of Service is used by which intrusion set?",
+  "answerable": true,
+  "expected_answer": "APT28 is the intrusion set that uses Network Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "APT28 type IntrusionSet"
+  ],
+  "source_id": "C017",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A018L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "What techniques are sub-techniques of endpoint DoS?",
+  "answerable": true,
+  "expected_answer": "OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation are subtechniques of Endpoint Denial of Service.",
+  "expected_evidence": [
+   "OSExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "ServiceExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "ApplicationExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "ApplicationorSystemExploitation subtechnique-of EndpointDenialOfService"
+  ],
+  "source_id": "C018",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A018S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Endpoint Denial of Service has which attack patterns as its subtechniques?",
+  "answerable": true,
+  "expected_answer": "OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation are subtechniques of Endpoint Denial of Service.",
+  "expected_evidence": [
+   "OSExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "ServiceExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "ApplicationExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "ApplicationorSystemExploitation subtechnique-of EndpointDenialOfService"
+  ],
+  "source_id": "C018",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A019L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "What are the sub-techniques of network DoS?",
+  "answerable": true,
+  "expected_answer": "DirectNetworkFlood and ReflectionAmplification are subtechniques of Network Denial of Service.",
+  "expected_evidence": [
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "ReflectionAmplification subtechnique-of NetworkDenialOfService"
+  ],
+  "source_id": "C019",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A019S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Network Denial of Service has which subtechniques?",
+  "answerable": true,
+  "expected_answer": "DirectNetworkFlood and ReflectionAmplification are subtechniques of Network Denial of Service.",
+  "expected_evidence": [
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "ReflectionAmplification subtechnique-of NetworkDenialOfService"
+  ],
+  "source_id": "C019",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A020L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which malware relies on application or system exploitation?",
+  "answerable": true,
+  "expected_answer": "Industroyer is the malware that uses Application or System Exploitation.",
+  "expected_evidence": [
+   "Industroyer uses ApplicationorSystemExploitation"
+  ],
+  "source_id": "C020",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A020S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Application or System Exploitation is used by which malware?",
+  "answerable": true,
+  "expected_answer": "Industroyer is the malware that uses Application or System Exploitation.",
+  "expected_evidence": [
+   "Industroyer uses ApplicationorSystemExploitation"
+  ],
+  "source_id": "C020",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A021L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which threat actor groups employ network DoS?",
+  "answerable": true,
+  "expected_answer": "APT28 is the intrusion set that uses Network Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService"
+  ],
+  "source_id": "C021",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A021S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which intrusion sets rely on Network Denial of Service?",
+  "answerable": true,
+  "expected_answer": "APT28 is the intrusion set that uses Network Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService"
+  ],
+  "source_id": "C021",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A022L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques affect servers?",
+  "answerable": true,
+  "expected_answer": "All attack patterns in the knowledge graph impact Server: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkDenialOfService impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server"
+  ],
+  "source_id": "C022",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A022S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Servers are impacted by which attack patterns?",
+  "answerable": true,
+  "expected_answer": "All attack patterns in the knowledge graph impact Server: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkDenialOfService impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server"
+  ],
+  "source_id": "C022",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A023L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques cite the CERT-EU report on DDoS?",
+  "answerable": true,
+  "expected_answer": "NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation all reference the CERT-EU DDoS March 2017 report.",
+  "expected_evidence": [
+   "NetworkDenialOfService referenced-by CERT-EUDDoSMarch2017",
+   "DirectNetworkFlood referenced-by CERT-EUDDoSMarch2017",
+   "ReflectionAmplification referenced-by CERT-EUDDoSMarch2017",
+   "OSExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ServiceExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ApplicationExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ApplicationorSystemExploitation referenced-by CERT-EUDDoSMarch2017"
+  ],
+  "source_id": "C023",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A023S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "The CERT-EU DDoS report is referenced by which attack patterns?",
+  "answerable": true,
+  "expected_answer": "NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation all reference the CERT-EU DDoS March 2017 report.",
+  "expected_evidence": [
+   "NetworkDenialOfService referenced-by CERT-EUDDoSMarch2017",
+   "DirectNetworkFlood referenced-by CERT-EUDDoSMarch2017",
+   "ReflectionAmplification referenced-by CERT-EUDDoSMarch2017",
+   "OSExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ServiceExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ApplicationExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ApplicationorSystemExploitation referenced-by CERT-EUDDoSMarch2017"
+  ],
+  "source_id": "C023",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A024L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which malicious software is capable of denial-of-service attacks?",
+  "answerable": true,
+  "expected_answer": "NKAbuse, Lucifer, ZxShell, OnionDuke, and Industroyer are all malware that can perform DoS-related attacks.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService",
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "Industroyer uses ApplicationorSystemExploitation"
+  ],
+  "source_id": "C024",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A024S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Denial-of-service attacks can be performed by which malware?",
+  "answerable": true,
+  "expected_answer": "NKAbuse, Lucifer, ZxShell, OnionDuke, and Industroyer are all malware that can perform DoS-related attacks.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService",
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "Industroyer uses ApplicationorSystemExploitation"
+  ],
+  "source_id": "C024",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A025L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "OS exhaustion flood is a sub-technique of what, and what does it affect?",
+  "answerable": true,
+  "expected_answer": "OSExhaustionFlood is a subtechnique of EndpointDenialOfService and impacts Server.",
+  "expected_evidence": [
+   "OSExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "OSExhaustionFlood impacts Server"
+  ],
+  "source_id": "C025",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A025S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which parent technique does OS Exhaustion Flood belong to, and which assets does it impact?",
+  "answerable": true,
+  "expected_answer": "OSExhaustionFlood is a subtechnique of EndpointDenialOfService and impacts Server.",
+  "expected_evidence": [
+   "OSExhaustionFlood subtechnique-of EndpointDenialOfService",
+   "OSExhaustionFlood impacts Server"
+  ],
+  "source_id": "C025",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A026L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "What attack technique is employed by APT28?",
+  "answerable": true,
+  "expected_answer": "APT28 uses Network Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService"
+  ],
+  "source_id": "C026",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A026S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "APT28 uses which attack pattern?",
+  "answerable": true,
+  "expected_answer": "APT28 uses Network Denial of Service.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService"
+  ],
+  "source_id": "C026",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A027L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques does the Cisco NetFlow DoS detection reference relate to?",
+  "answerable": true,
+  "expected_answer": "NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, OSExhaustionFlood, ServiceExhaustionFlood, and ApplicationExhaustionFlood are all referenced by CiscoDoSdetectNetflow.",
+  "expected_evidence": [
+   "NetworkDenialOfService referenced-by CiscoDoSdetectNetflow",
+   "DirectNetworkFlood referenced-by CiscoDoSdetectNetflow",
+   "ReflectionAmplification referenced-by CiscoDoSdetectNetflow",
+   "OSExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "ServiceExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "ApplicationExhaustionFlood referenced-by CiscoDoSdetectNetflow"
+  ],
+  "source_id": "C027",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A027S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "The Cisco DoS detect Netflow reference is linked to which attack patterns?",
+  "answerable": true,
+  "expected_answer": "NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, OSExhaustionFlood, ServiceExhaustionFlood, and ApplicationExhaustionFlood are all referenced by CiscoDoSdetectNetflow.",
+  "expected_evidence": [
+   "NetworkDenialOfService referenced-by CiscoDoSdetectNetflow",
+   "DirectNetworkFlood referenced-by CiscoDoSdetectNetflow",
+   "ReflectionAmplification referenced-by CiscoDoSdetectNetflow",
+   "OSExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "ServiceExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "ApplicationExhaustionFlood referenced-by CiscoDoSdetectNetflow"
+  ],
+  "source_id": "C027",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A028L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which malicious software carries out direct network floods?",
+  "answerable": true,
+  "expected_answer": "There is no malware directly linked to Direct Network Flood in the knowledge graph. Direct Network Flood is a subtechnique of Network Denial of Service, which is used by NKAbuse and Lucifer.",
+  "expected_evidence": [
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService"
+  ],
+  "source_id": "C028",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A028S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Direct Network Flood is used by which malware?",
+  "answerable": true,
+  "expected_answer": "There is no malware directly linked to Direct Network Flood in the knowledge graph. Direct Network Flood is a subtechnique of Network Denial of Service, which is used by NKAbuse and Lucifer.",
+  "expected_evidence": [
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService"
+  ],
+  "source_id": "C028",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A029L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which threat group employs endpoint DoS?",
+  "answerable": true,
+  "expected_answer": "SandwormTeam is the intrusion set that uses Endpoint Denial of Service.",
+  "expected_evidence": [
+   "SandwormTeam uses EndpointDenialOfService"
+  ],
+  "source_id": "C029",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A029S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Endpoint Denial of Service is used by which intrusion set?",
+  "answerable": true,
+  "expected_answer": "SandwormTeam is the intrusion set that uses Endpoint Denial of Service.",
+  "expected_evidence": [
+   "SandwormTeam uses EndpointDenialOfService"
+  ],
+  "source_id": "C029",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A030L",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques have an availability impact?",
+  "answerable": true,
+  "expected_answer": "All attack patterns in the knowledge graph have Availability as impact type: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkDenialOfService impact-type Availability",
+   "DirectNetworkFlood impact-type Availability",
+   "ReflectionAmplification impact-type Availability",
+   "EndpointDenialOfService impact-type Availability",
+   "OSExhaustionFlood impact-type Availability",
+   "ServiceExhaustionFlood impact-type Availability",
+   "ApplicationExhaustionFlood impact-type Availability",
+   "ApplicationorSystemExploitation impact-type Availability"
+  ],
+  "source_id": "C030",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A030S",
+  "group": "A",
+  "category": "threat_reasoning",
+  "question": "Availability is the impact type of which attack patterns?",
+  "answerable": true,
+  "expected_answer": "All attack patterns in the knowledge graph have Availability as impact type: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkDenialOfService impact-type Availability",
+   "DirectNetworkFlood impact-type Availability",
+   "ReflectionAmplification impact-type Availability",
+   "EndpointDenialOfService impact-type Availability",
+   "OSExhaustionFlood impact-type Availability",
+   "ServiceExhaustionFlood impact-type Availability",
+   "ApplicationExhaustionFlood impact-type Availability",
+   "ApplicationorSystemExploitation impact-type Availability"
+  ],
+  "source_id": "C030",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A031L",
+  "group": "A",
+  "category": "detection",
+  "question": "What data components can spot an OS exhaustion flood?",
+  "answerable": true,
+  "expected_answer": "OSExhaustionFlood can be detected by NetworkTrafficContent, NetworkTrafficFlow, and HostStatus.",
+  "expected_evidence": [
+   "NetworkTrafficContent detects OSExhaustionFlood",
+   "NetworkTrafficFlow detects OSExhaustionFlood",
+   "HostStatus detects OSExhaustionFlood"
+  ],
+  "source_id": "C031",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A031S",
+  "group": "A",
+  "category": "detection",
+  "question": "An OS Exhaustion Flood can be detected by which data components?",
+  "answerable": true,
+  "expected_answer": "OSExhaustionFlood can be detected by NetworkTrafficContent, NetworkTrafficFlow, and HostStatus.",
+  "expected_evidence": [
+   "NetworkTrafficContent detects OSExhaustionFlood",
+   "NetworkTrafficFlow detects OSExhaustionFlood",
+   "HostStatus detects OSExhaustionFlood"
+  ],
+  "source_id": "C031",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A032L",
+  "group": "A",
+  "category": "detection",
+  "question": "Which telemetry components identify endpoint DoS?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow, NetworkTrafficContent, and HostStatus can detect Endpoint Denial of Service.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects EndpointDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "HostStatus detects EndpointDenialOfService"
+  ],
+  "source_id": "C032",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A032S",
+  "group": "A",
+  "category": "detection",
+  "question": "Endpoint Denial of Service is detected by which data components?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow, NetworkTrafficContent, and HostStatus can detect Endpoint Denial of Service.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects EndpointDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "HostStatus detects EndpointDenialOfService"
+  ],
+  "source_id": "C032",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A033L",
+  "group": "A",
+  "category": "detection",
+  "question": "What data components can spot application or system exploitation?",
+  "answerable": true,
+  "expected_answer": "ApplicationLogContent, HostStatus, NetworkTrafficContent, and NetworkTrafficFlow can detect Application or System Exploitation.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ApplicationorSystemExploitation",
+   "HostStatus detects ApplicationorSystemExploitation",
+   "NetworkTrafficContent detects ApplicationorSystemExploitation",
+   "NetworkTrafficFlow detects ApplicationorSystemExploitation"
+  ],
+  "source_id": "C033",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A033S",
+  "group": "A",
+  "category": "detection",
+  "question": "Application or System Exploitation can be detected by which data components?",
+  "answerable": true,
+  "expected_answer": "ApplicationLogContent, HostStatus, NetworkTrafficContent, and NetworkTrafficFlow can detect Application or System Exploitation.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ApplicationorSystemExploitation",
+   "HostStatus detects ApplicationorSystemExploitation",
+   "NetworkTrafficContent detects ApplicationorSystemExploitation",
+   "NetworkTrafficFlow detects ApplicationorSystemExploitation"
+  ],
+  "source_id": "C033",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A034L",
+  "group": "A",
+  "category": "detection",
+  "question": "Which data sources can be used to detect reflection amplification attacks?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow and HostStatus can detect Reflection Amplification.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects ReflectionAmplification",
+   "HostStatus detects ReflectionAmplification"
+  ],
+  "source_id": "C034",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A034S",
+  "group": "A",
+  "category": "detection",
+  "question": "For detecting Reflection Amplification, which data sources are available?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow and HostStatus can detect Reflection Amplification.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects ReflectionAmplification",
+   "HostStatus detects ReflectionAmplification"
+  ],
+  "source_id": "C034",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A035L",
+  "group": "A",
+  "category": "detection",
+  "question": "Which data components describe network traffic?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow and NetworkTrafficContent are the data components that represent network traffic.",
+  "expected_evidence": [
+   "NetworkTrafficFlow type DataComponent",
+   "NetworkTrafficContent type DataComponent"
+  ],
+  "source_id": "C035",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A035S",
+  "group": "A",
+  "category": "detection",
+  "question": "Network traffic is represented by which data components?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow and NetworkTrafficContent are the data components that represent network traffic.",
+  "expected_evidence": [
+   "NetworkTrafficFlow type DataComponent",
+   "NetworkTrafficContent type DataComponent"
+  ],
+  "source_id": "C035",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A036L",
+  "group": "A",
+  "category": "detection",
+  "question": "Which attack techniques can application log content reveal?",
+  "answerable": true,
+  "expected_answer": "ApplicationLogContent detects ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "ApplicationLogContent detects ApplicationExhaustionFlood",
+   "ApplicationLogContent detects ApplicationorSystemExploitation"
+  ],
+  "source_id": "C036",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A036S",
+  "group": "A",
+  "category": "detection",
+  "question": "Application Log Content can detect which attack patterns?",
+  "answerable": true,
+  "expected_answer": "ApplicationLogContent detects ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "ApplicationLogContent detects ApplicationExhaustionFlood",
+   "ApplicationLogContent detects ApplicationorSystemExploitation"
+  ],
+  "source_id": "C036",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A037L",
+  "group": "A",
+  "category": "detection",
+  "question": "Which attack techniques can host status monitoring detect?",
+  "answerable": true,
+  "expected_answer": "HostStatus detects NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "HostStatus detects NetworkDenialOfService",
+   "HostStatus detects DirectNetworkFlood",
+   "HostStatus detects ReflectionAmplification",
+   "HostStatus detects EndpointDenialOfService",
+   "HostStatus detects OSExhaustionFlood",
+   "HostStatus detects ServiceExhaustionFlood",
+   "HostStatus detects ApplicationExhaustionFlood",
+   "HostStatus detects ApplicationorSystemExploitation"
+  ],
+  "source_id": "C037",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A037S",
+  "group": "A",
+  "category": "detection",
+  "question": "Host Status can detect which attack patterns?",
+  "answerable": true,
+  "expected_answer": "HostStatus detects NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "HostStatus detects NetworkDenialOfService",
+   "HostStatus detects DirectNetworkFlood",
+   "HostStatus detects ReflectionAmplification",
+   "HostStatus detects EndpointDenialOfService",
+   "HostStatus detects OSExhaustionFlood",
+   "HostStatus detects ServiceExhaustionFlood",
+   "HostStatus detects ApplicationExhaustionFlood",
+   "HostStatus detects ApplicationorSystemExploitation"
+  ],
+  "source_id": "C037",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A038L",
+  "group": "A",
+  "category": "detection",
+  "question": "Which telemetry components identify a service exhaustion flood?",
+  "answerable": true,
+  "expected_answer": "ApplicationLogContent, NetworkTrafficContent, NetworkTrafficFlow, and HostStatus detect Service Exhaustion Flood.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "NetworkTrafficFlow detects ServiceExhaustionFlood",
+   "HostStatus detects ServiceExhaustionFlood"
+  ],
+  "source_id": "C038",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A038S",
+  "group": "A",
+  "category": "detection",
+  "question": "Service Exhaustion Flood is detected by which data components?",
+  "answerable": true,
+  "expected_answer": "ApplicationLogContent, NetworkTrafficContent, NetworkTrafficFlow, and HostStatus detect Service Exhaustion Flood.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "NetworkTrafficFlow detects ServiceExhaustionFlood",
+   "HostStatus detects ServiceExhaustionFlood"
+  ],
+  "source_id": "C038",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A039L",
+  "group": "A",
+  "category": "detection",
+  "question": "Which attack techniques can network traffic content reveal?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficContent detects EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficContent detects OSExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationorSystemExploitation"
+  ],
+  "source_id": "C039",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A039S",
+  "group": "A",
+  "category": "detection",
+  "question": "Network Traffic Content can detect which attack patterns?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficContent detects EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficContent detects OSExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationorSystemExploitation"
+  ],
+  "source_id": "C039",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A040L",
+  "group": "A",
+  "category": "detection",
+  "question": "What is the number of data components in the knowledge graph?",
+  "answerable": true,
+  "expected_answer": "There are 4 data components in the knowledge graph: NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent.",
+  "expected_evidence": [
+   "NetworkTrafficFlow type DataComponent",
+   "NetworkTrafficContent type DataComponent",
+   "HostStatus type DataComponent",
+   "ApplicationLogContent type DataComponent"
+  ],
+  "source_id": "C040",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A040S",
+  "group": "A",
+  "category": "detection",
+  "question": "In the knowledge graph, how many data components are there?",
+  "answerable": true,
+  "expected_answer": "There are 4 data components in the knowledge graph: NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent.",
+  "expected_evidence": [
+   "NetworkTrafficFlow type DataComponent",
+   "NetworkTrafficContent type DataComponent",
+   "HostStatus type DataComponent",
+   "ApplicationLogContent type DataComponent"
+  ],
+  "source_id": "C040",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A041L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Which attack techniques can network traffic filtering mitigate?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates DirectNetworkFlood",
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "FilterNetworkTraffic mitigates OSExhaustionFlood",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ],
+  "source_id": "C041",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A041S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Filter Network Traffic can mitigate which attack patterns?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates DirectNetworkFlood",
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "FilterNetworkTraffic mitigates OSExhaustionFlood",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ],
+  "source_id": "C041",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A042L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "What can be done to mitigate an OS exhaustion flood?",
+  "answerable": true,
+  "expected_answer": "OS Exhaustion Flood can be mitigated by FilterNetworkTraffic.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates OSExhaustionFlood"
+  ],
+  "source_id": "C042",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A042S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Which mitigation should we apply against OS Exhaustion Flood?",
+  "answerable": true,
+  "expected_answer": "OS Exhaustion Flood can be mitigated by FilterNetworkTraffic.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates OSExhaustionFlood"
+  ],
+  "source_id": "C042",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A043L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "What protections exist against endpoint DoS?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the defense available against Endpoint Denial of Service.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates EndpointDenialOfService"
+  ],
+  "source_id": "C043",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A043S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Against Endpoint Denial of Service, which defenses are available?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the defense available against Endpoint Denial of Service.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates EndpointDenialOfService"
+  ],
+  "source_id": "C043",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A044L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "What can be done to mitigate an application exhaustion flood?",
+  "answerable": true,
+  "expected_answer": "Application Exhaustion Flood can be mitigated by FilterNetworkTraffic.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood"
+  ],
+  "source_id": "C044",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A044S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Which mitigation should we apply against Application Exhaustion Flood?",
+  "answerable": true,
+  "expected_answer": "Application Exhaustion Flood can be mitigated by FilterNetworkTraffic.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood"
+  ],
+  "source_id": "C044",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A045L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Which countermeasure mitigates application or system exploitation?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the course of action that mitigates Application or System Exploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ],
+  "source_id": "C045",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A045S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Application or System Exploitation is mitigated by which course of action?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the course of action that mitigates Application or System Exploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ],
+  "source_id": "C045",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A046L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Which countermeasures are there for a direct network flood?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates Direct Network Flood.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates DirectNetworkFlood"
+  ],
+  "source_id": "C046",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A046S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "For Direct Network Flood, what mitigations exist?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates Direct Network Flood.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates DirectNetworkFlood"
+  ],
+  "source_id": "C046",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A047L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "What countermeasures does the knowledge graph contain?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the only course of action defined in the knowledge graph.",
+  "expected_evidence": [
+   "FilterNetworkTraffic type CourseOfAction"
+  ],
+  "source_id": "C047",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A047S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "In the knowledge graph, which courses of action are defined?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the only course of action defined in the knowledge graph.",
+  "expected_evidence": [
+   "FilterNetworkTraffic type CourseOfAction"
+  ],
+  "source_id": "C047",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A048L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Can network traffic filtering mitigate both reflection amplification and service exhaustion floods?",
+  "answerable": true,
+  "expected_answer": "Yes, FilterNetworkTraffic mitigates both Reflection Amplification and Service Exhaustion Flood.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood"
+  ],
+  "source_id": "C048",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A048S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Are Reflection Amplification and Service Exhaustion Flood both mitigated by Filter Network Traffic?",
+  "answerable": true,
+  "expected_answer": "Yes, FilterNetworkTraffic mitigates both Reflection Amplification and Service Exhaustion Flood.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood"
+  ],
+  "source_id": "C048",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A049L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Which attack techniques does network traffic filtering mitigate?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates all DoS attack patterns: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates DirectNetworkFlood",
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "FilterNetworkTraffic mitigates OSExhaustionFlood",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ],
+  "source_id": "C049",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A049S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "Filter Network Traffic mitigates which attack patterns?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates all DoS attack patterns: NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates DirectNetworkFlood",
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "FilterNetworkTraffic mitigates OSExhaustionFlood",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ],
+  "source_id": "C049",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A050L",
+  "group": "A",
+  "category": "mitigation",
+  "question": "What defenses work against application or system exploitation?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the defense against Application or System Exploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ],
+  "source_id": "C050",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A050S",
+  "group": "A",
+  "category": "mitigation",
+  "question": "To defend against Application or System Exploitation, what can be done?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic is the defense against Application or System Exploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation"
+  ],
+  "source_id": "C050",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A051L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "What devices are in LAN 1?",
+  "answerable": true,
+  "expected_answer": "LAN1 contains POP3Server1, DNSServer, SMTPServer1, and Router1.",
+  "expected_evidence": [
+   "LAN1 contains POP3Server1",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains Router1"
+  ],
+  "source_id": "C051",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A051S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "LAN1 contains which devices?",
+  "answerable": true,
+  "expected_answer": "LAN1 contains POP3Server1, DNSServer, SMTPServer1, and Router1.",
+  "expected_evidence": [
+   "LAN1 contains POP3Server1",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains Router1"
+  ],
+  "source_id": "C051",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A052L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "What devices are in LAN 2?",
+  "answerable": true,
+  "expected_answer": "LAN2 contains WirelessAP, Laptop1, Laptop2, Mobile, Firewall, and Desktop1.",
+  "expected_evidence": [
+   "LAN2 contains WirelessAP",
+   "LAN2 contains Laptop1",
+   "LAN2 contains Laptop2",
+   "LAN2 contains Mobile",
+   "LAN2 contains Firewall",
+   "LAN2 contains Desktop1"
+  ],
+  "source_id": "C052",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A052S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "LAN2 contains which devices?",
+  "answerable": true,
+  "expected_answer": "LAN2 contains WirelessAP, Laptop1, Laptop2, Mobile, Firewall, and Desktop1.",
+  "expected_evidence": [
+   "LAN2 contains WirelessAP",
+   "LAN2 contains Laptop1",
+   "LAN2 contains Laptop2",
+   "LAN2 contains Mobile",
+   "LAN2 contains Firewall",
+   "LAN2 contains Desktop1"
+  ],
+  "source_id": "C052",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A053L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "What devices belong to the remote network?",
+  "answerable": true,
+  "expected_answer": "The Remote network contains VPNServer and Desktop2.",
+  "expected_evidence": [
+   "Remote contains VPNServer",
+   "Remote contains Desktop2"
+  ],
+  "source_id": "C053",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A053S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "The Remote network includes which devices?",
+  "answerable": true,
+  "expected_answer": "The Remote network contains VPNServer and Desktop2.",
+  "expected_evidence": [
+   "Remote contains VPNServer",
+   "Remote contains Desktop2"
+  ],
+  "source_id": "C053",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A054L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "Which devices are cabled to Router 1?",
+  "answerable": true,
+  "expected_answer": "POP3Server1, DNSServer, and SMTPServer1 are connected to Router1 via wired connection.",
+  "expected_evidence": [
+   "POP3Server1 wired_connection Router1",
+   "DNSServer wired_connection Router1",
+   "SMTPServer1 wired_connection Router1"
+  ],
+  "source_id": "C054",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A054S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "Router1 has wired connections to which devices?",
+  "answerable": true,
+  "expected_answer": "POP3Server1, DNSServer, and SMTPServer1 are connected to Router1 via wired connection.",
+  "expected_evidence": [
+   "POP3Server1 wired_connection Router1",
+   "DNSServer wired_connection Router1",
+   "SMTPServer1 wired_connection Router1"
+  ],
+  "source_id": "C054",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A055L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "Which devices connect over Wi-Fi in the network?",
+  "answerable": true,
+  "expected_answer": "Laptop1, Laptop2, Desktop1, and Mobile use wireless connection to WirelessAP.",
+  "expected_evidence": [
+   "Laptop1 wireless_connection WirelessAP",
+   "Laptop2 wireless_connection WirelessAP",
+   "Desktop1 wireless_connection WirelessAP",
+   "Mobile wireless_connection WirelessAP"
+  ],
+  "source_id": "C055",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A055S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "In the network, which devices are connected wirelessly?",
+  "answerable": true,
+  "expected_answer": "Laptop1, Laptop2, Desktop1, and Mobile use wireless connection to WirelessAP.",
+  "expected_evidence": [
+   "Laptop1 wireless_connection WirelessAP",
+   "Laptop2 wireless_connection WirelessAP",
+   "Desktop1 wireless_connection WirelessAP",
+   "Mobile wireless_connection WirelessAP"
+  ],
+  "source_id": "C055",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A056L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "Which servers give personal computers access to email?",
+  "answerable": true,
+  "expected_answer": "POP3Server1 provides mail access to Laptop1, Laptop2, Desktop1, and Mobile.",
+  "expected_evidence": [
+   "POP3Server1 provide_mail_access Laptop1",
+   "POP3Server1 provide_mail_access Laptop2",
+   "POP3Server1 provide_mail_access Desktop1",
+   "POP3Server1 provide_mail_access Mobile"
+  ],
+  "source_id": "C056",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A056S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "Personal computers get mail access from which servers?",
+  "answerable": true,
+  "expected_answer": "POP3Server1 provides mail access to Laptop1, Laptop2, Desktop1, and Mobile.",
+  "expected_evidence": [
+   "POP3Server1 provide_mail_access Laptop1",
+   "POP3Server1 provide_mail_access Laptop2",
+   "POP3Server1 provide_mail_access Desktop1",
+   "POP3Server1 provide_mail_access Mobile"
+  ],
+  "source_id": "C056",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A057L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "Which server offers VPN access?",
+  "answerable": true,
+  "expected_answer": "VPNServer provides VPN access to Desktop2, WirelessAP, and Router1.",
+  "expected_evidence": [
+   "VPNServer provides_vpn_access Desktop2",
+   "VPNServer provides_vpn_access WirelessAP",
+   "VPNServer provides_vpn_access Router1"
+  ],
+  "source_id": "C057",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A057S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "VPN access is provided by which server?",
+  "answerable": true,
+  "expected_answer": "VPNServer provides VPN access to Desktop2, WirelessAP, and Router1.",
+  "expected_evidence": [
+   "VPNServer provides_vpn_access Desktop2",
+   "VPNServer provides_vpn_access WirelessAP",
+   "VPNServer provides_vpn_access Router1"
+  ],
+  "source_id": "C057",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A058L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "What device does traffic filtering in LAN 2?",
+  "answerable": true,
+  "expected_answer": "Firewall filters traffic to Router1 and VPNServer.",
+  "expected_evidence": [
+   "Firewall filter_traffic Router1",
+   "Firewall filter_traffic VPNServer"
+  ],
+  "source_id": "C058",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A058S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "In LAN2, traffic is filtered by which device?",
+  "answerable": true,
+  "expected_answer": "Firewall filters traffic to Router1 and VPNServer.",
+  "expected_evidence": [
+   "Firewall filter_traffic Router1",
+   "Firewall filter_traffic VPNServer"
+  ],
+  "source_id": "C058",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A059L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "Which DNS server handles mail resolution in the network?",
+  "answerable": true,
+  "expected_answer": "DNSServer resolves mail for SMTPServer1 and also validates its mail domains.",
+  "expected_evidence": [
+   "DNSServer resolves_mail SMTPServer1",
+   "DNSServer validates_mail_domains SMTPServer1"
+  ],
+  "source_id": "C059",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A059S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "In the network, mail is resolved by which DNS server?",
+  "answerable": true,
+  "expected_answer": "DNSServer resolves mail for SMTPServer1 and also validates its mail domains.",
+  "expected_evidence": [
+   "DNSServer resolves_mail SMTPServer1",
+   "DNSServer validates_mail_domains SMTPServer1"
+  ],
+  "source_id": "C059",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A060L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "What is the number of networks defined in the knowledge graph?",
+  "answerable": true,
+  "expected_answer": "There are 3 networks defined: LAN1, LAN2, and the Remote network.",
+  "expected_evidence": [
+   "LAN1 type Network",
+   "LAN2 type Network",
+   "Remote type Network"
+  ],
+  "source_id": "C060",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A060S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "In the knowledge graph, how many networks are defined?",
+  "answerable": true,
+  "expected_answer": "There are 3 networks defined: LAN1, LAN2, and the Remote network.",
+  "expected_evidence": [
+   "LAN1 type Network",
+   "LAN2 type Network",
+   "Remote type Network"
+  ],
+  "source_id": "C060",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A061L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Which local network holds assets that endpoint DoS could affect?",
+  "answerable": true,
+  "expected_answer": "LAN1 contains server assets impacted by EndpointDenialOfService: DNSServer, SMTPServer1, and POP3Server1. These are subclasses of Server, and EndpointDenialOfService impacts Server.",
+  "expected_evidence": [
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server"
+  ],
+  "source_id": "C061",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A061S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Endpoint Denial of Service may impact assets located in which LAN?",
+  "answerable": true,
+  "expected_answer": "LAN1 contains server assets impacted by EndpointDenialOfService: DNSServer, SMTPServer1, and POP3Server1. These are subclasses of Server, and EndpointDenialOfService impacts Server.",
+  "expected_evidence": [
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server"
+  ],
+  "source_id": "C061",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A062L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Which malicious software could hit LAN 1 devices using denial-of-service techniques?",
+  "answerable": true,
+  "expected_answer": "NKAbuse and Lucifer use NetworkDenialOfService; ZxShell and OnionDuke use EndpointDenialOfService. Both attack patterns impact Server. LAN1 contains DNSServer, SMTPServer1, and POP3Server1, which are subclasses of Server.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "SMTPServer subClassOf Server"
+  ],
+  "source_id": "C062",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A062S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Devices in LAN1 could be affected through DoS techniques by which malware?",
+  "answerable": true,
+  "expected_answer": "NKAbuse and Lucifer use NetworkDenialOfService; ZxShell and OnionDuke use EndpointDenialOfService. Both attack patterns impact Server. LAN1 contains DNSServer, SMTPServer1, and POP3Server1, which are subclasses of Server.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "SMTPServer subClassOf Server"
+  ],
+  "source_id": "C062",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A063L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Which threat groups could affect the DNS server using known attack techniques?",
+  "answerable": true,
+  "expected_answer": "APT28 uses NetworkDenialOfService and SandwormTeam uses EndpointDenialOfService. Both impact Server. DNSServer is a subclass of Server contained in LAN1.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "SandwormTeam uses EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "DNSServer subClassOf Server"
+  ],
+  "source_id": "C063",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A063S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Through known attack patterns, the DNS server could be impacted by which intrusion sets?",
+  "answerable": true,
+  "expected_answer": "APT28 uses NetworkDenialOfService and SandwormTeam uses EndpointDenialOfService. Both impact Server. DNSServer is a subclass of Server contained in LAN1.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "SandwormTeam uses EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "DNSServer subClassOf Server"
+  ],
+  "source_id": "C063",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A064L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "What countermeasures protect the SMTP server against known DoS threats?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates all DoS attack patterns that impact Server. SMTPServer1 is a subclass of Server contained in LAN1, so FilterNetworkTraffic protects it.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains SMTPServer1",
+   "SMTPServer subClassOf Server"
+  ],
+  "source_id": "C064",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A064S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Against known DoS threats, the SMTP server is protected by which mitigations?",
+  "answerable": true,
+  "expected_answer": "FilterNetworkTraffic mitigates all DoS attack patterns that impact Server. SMTPServer1 is a subclass of Server contained in LAN1, so FilterNetworkTraffic protects it.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains SMTPServer1",
+   "SMTPServer subClassOf Server"
+  ],
+  "source_id": "C064",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A065L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "What data components could spot attacks against assets in LAN 1?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent detect DoS attacks that impact Server. LAN1 contains DNSServer, SMTPServer1, and POP3Server1, which are subclasses of Server.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "HostStatus detects NetworkDenialOfService",
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server",
+   "DNSServer subClassOf Server"
+  ],
+  "source_id": "C065",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A065S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Attacks targeting assets in LAN1 could be detected by which data components?",
+  "answerable": true,
+  "expected_answer": "NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent detect DoS attacks that impact Server. LAN1 contains DNSServer, SMTPServer1, and POP3Server1, which are subclasses of Server.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "HostStatus detects NetworkDenialOfService",
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server",
+   "DNSServer subClassOf Server"
+  ],
+  "source_id": "C065",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A066L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Which attack techniques could affect the VPN server?",
+  "answerable": true,
+  "expected_answer": "VPNServer is a server. All DoS attack patterns that impact Server may also impact VPNServer, including NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "VPNServer subClassOf Server",
+   "NetworkDenialOfService impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server"
+  ],
+  "source_id": "C066",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A066S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "The VPN server may be impacted by which attack patterns?",
+  "answerable": true,
+  "expected_answer": "VPNServer is a server. All DoS attack patterns that impact Server may also impact VPNServer, including NetworkDenialOfService, DirectNetworkFlood, ReflectionAmplification, EndpointDenialOfService, OSExhaustionFlood, ServiceExhaustionFlood, ApplicationExhaustionFlood, and ApplicationorSystemExploitation.",
+  "expected_evidence": [
+   "VPNServer subClassOf Server",
+   "NetworkDenialOfService impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server"
+  ],
+  "source_id": "C066",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A067L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Which threat groups could go after the email infrastructure?",
+  "answerable": true,
+  "expected_answer": "APT28 uses NetworkDenialOfService and SandwormTeam uses EndpointDenialOfService, both impacting Server. The mail infrastructure (SMTPServer1, POP3Server1) is in LAN1 and is a subclass of Server.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "SandwormTeam uses EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server"
+  ],
+  "source_id": "C067",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A067S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "The mail infrastructure could be targeted by which intrusion sets?",
+  "answerable": true,
+  "expected_answer": "APT28 uses NetworkDenialOfService and SandwormTeam uses EndpointDenialOfService, both impacting Server. The mail infrastructure (SMTPServer1, POP3Server1) is in LAN1 and is a subclass of Server.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "SandwormTeam uses EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "SMTPServer subClassOf Server",
+   "POP3Server subClassOf Server"
+  ],
+  "source_id": "C067",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A068L",
+  "group": "A",
+  "category": "network_topology",
+  "question": "Which LAN 2 devices have their traffic filtered by the firewall?",
+  "answerable": true,
+  "expected_answer": "LAN2 contains WirelessAP, Laptop1, Laptop2, Mobile, Firewall, and Desktop1. The Firewall filters traffic to Router1 and VPNServer.",
+  "expected_evidence": [
+   "LAN2 contains WirelessAP",
+   "LAN2 contains Laptop1",
+   "LAN2 contains Laptop2",
+   "LAN2 contains Mobile",
+   "LAN2 contains Firewall",
+   "LAN2 contains Desktop1",
+   "Firewall filter_traffic Router1",
+   "Firewall filter_traffic VPNServer"
+  ],
+  "source_id": "C068",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A068S",
+  "group": "A",
+  "category": "network_topology",
+  "question": "Among the devices in LAN2, which ones are filtered by the Firewall?",
+  "answerable": true,
+  "expected_answer": "LAN2 contains WirelessAP, Laptop1, Laptop2, Mobile, Firewall, and Desktop1. The Firewall filters traffic to Router1 and VPNServer.",
+  "expected_evidence": [
+   "LAN2 contains WirelessAP",
+   "LAN2 contains Laptop1",
+   "LAN2 contains Laptop2",
+   "LAN2 contains Mobile",
+   "LAN2 contains Firewall",
+   "LAN2 contains Desktop1",
+   "Firewall filter_traffic Router1",
+   "Firewall filter_traffic VPNServer"
+  ],
+  "source_id": "C068",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A069L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Which malicious software employs techniques affecting the servers in LAN 1?",
+  "answerable": true,
+  "expected_answer": "NKAbuse and Lucifer use NetworkDenialOfService; ZxShell and OnionDuke use EndpointDenialOfService. Both impact Server. LAN1 contains DNSServer, SMTPServer1, and POP3Server1, which are subclasses of Server.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService",
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "POP3Server subClassOf Server",
+   "SMTPServer subClassOf Server"
+  ],
+  "source_id": "C069",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A069S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Servers present in LAN1 are impacted by techniques used by which malware?",
+  "answerable": true,
+  "expected_answer": "NKAbuse and Lucifer use NetworkDenialOfService; ZxShell and OnionDuke use EndpointDenialOfService. Both impact Server. LAN1 contains DNSServer, SMTPServer1, and POP3Server1, which are subclasses of Server.",
+  "expected_evidence": [
+   "NKAbuse uses NetworkDenialOfService",
+   "Lucifer uses NetworkDenialOfService",
+   "ZxShell uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains DNSServer",
+   "LAN1 contains SMTPServer1",
+   "LAN1 contains POP3Server1",
+   "DNSServer subClassOf Server",
+   "POP3Server subClassOf Server",
+   "SMTPServer subClassOf Server"
+  ],
+  "source_id": "C069",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-A070L",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "What detection components could spot attacks against the POP3 server?",
+  "answerable": true,
+  "expected_answer": "POP3Server1 is a subclass of Server in LAN1. NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent detect DoS attacks that impact Server, so they could identify attacks on POP3Server1.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "HostStatus detects NetworkDenialOfService",
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains POP3Server1",
+   "POP3Server subClassOf Server"
+  ],
+  "source_id": "C070",
+  "paraphrase_type": "lexical"
+ },
+ {
+  "id": "X-A070S",
+  "group": "A",
+  "category": "multi_hop",
+  "question": "Attacks on the POP3 server could be identified by which detection components?",
+  "answerable": true,
+  "expected_answer": "POP3Server1 is a subclass of Server in LAN1. NetworkTrafficFlow, NetworkTrafficContent, HostStatus, and ApplicationLogContent detect DoS attacks that impact Server, so they could identify attacks on POP3Server1.",
+  "expected_evidence": [
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "HostStatus detects NetworkDenialOfService",
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "NetworkDenialOfService impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "LAN1 contains POP3Server1",
+   "POP3Server subClassOf Server"
+  ],
+  "source_id": "C070",
+  "paraphrase_type": "structural"
+ },
+ {
+  "id": "X-B01",
+  "group": "B",
+  "category": "threat_reasoning",
+  "question": "Which platforms are affected by OS Exhaustion Flood?",
+  "answerable": true,
+  "expected_answer": "OS Exhaustion Flood affects Windows, Linux and macOS.",
+  "expected_evidence": [
+   "OSExhaustionFlood platforms Windows\nLinux\nmacOS"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern) WHERE ap.uri ENDS WITH '#OSExhaustionFlood' RETURN ap.uri AS subject, 'platforms' AS predicate, ap.`ns2__platforms` AS object"
+ },
+ {
+  "id": "X-B02",
+  "group": "B",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques can affect container environments?",
+  "answerable": true,
+  "expected_answer": "Network Denial of Service and Endpoint Denial of Service list Containers among their platforms.",
+  "expected_evidence": [
+   "EndpointDenialOfService platforms Windows\nIaaS\nLinux\nmacOS\nContainers",
+   "NetworkDenialOfService platforms Windows\nIaaS\nLinux\nmacOS\nContainers"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern) WHERE ap.`ns2__platforms` CONTAINS 'Containers' RETURN ap.uri AS subject, 'platforms' AS predicate, ap.`ns2__platforms` AS object"
+ },
+ {
+  "id": "X-B03",
+  "group": "B",
+  "category": "threat_reasoning",
+  "question": "Which external references document Service Exhaustion Flood?",
+  "answerable": true,
+  "expected_answer": "Five references: the Arbor annual DoS report (January 2018), Arbor on SSL DoS (April 2012), the CERT-EU DDoS report (March 2017), the Cisco guide on DoS detection with NetFlow and Cloudflare on HTTP floods.",
+  "expected_evidence": [
+   "ServiceExhaustionFlood referenced-by ArborAnnualDoSreportJan2018",
+   "ServiceExhaustionFlood referenced-by ArborSSLDoSApril2012",
+   "ServiceExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ServiceExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "ServiceExhaustionFlood referenced-by CloudflareHTTPflood"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern)-[r:`ns2__referenced-by`]->(ref) WHERE ap.uri ENDS WITH '#ServiceExhaustionFlood' RETURN ap.uri AS subject, type(r) AS predicate, ref.uri AS object"
+ },
+ {
+  "id": "X-B04",
+  "group": "B",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques are documented by Cloudflare publications?",
+  "answerable": true,
+  "expected_answer": "OS Exhaustion Flood (Cloudflare on SYN floods), Service Exhaustion Flood (Cloudflare on HTTP floods) and Reflection Amplification (four Cloudflare articles: DNS amplification, NTP amplification, reflection DoS of May 2017, Memcrashed of February 2018).",
+  "expected_evidence": [
+   "OSExhaustionFlood referenced-by CloudflareSynFlood",
+   "ReflectionAmplification referenced-by CloudflareDNSamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareMemcrashedFeb2018",
+   "ReflectionAmplification referenced-by CloudflareNTPamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareReflectionDoSMay2017",
+   "ServiceExhaustionFlood referenced-by CloudflareHTTPflood"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern)-[r:`ns2__referenced-by`]->(ref) WHERE ref.uri CONTAINS '#Cloudflare' RETURN ap.uri AS subject, type(r) AS predicate, ref.uri AS object"
+ },
+ {
+  "id": "X-B05",
+  "group": "B",
+  "category": "detection",
+  "question": "Which data component belongs to the Sensor Health data source?",
+  "answerable": true,
+  "expected_answer": "Host Status.",
+  "expected_evidence": [
+   "HostStatus data-source Sensor Health"
+  ],
+  "gold_cypher": "MATCH (dc:ns2__DataComponent) WHERE dc.`ns2__data-source` = 'Sensor Health' RETURN dc.uri AS subject, 'data-source' AS predicate, dc.`ns2__data-source` AS object"
+ },
+ {
+  "id": "X-B06",
+  "group": "B",
+  "category": "detection",
+  "question": "Which data source does the Application Log Content component belong to?",
+  "answerable": true,
+  "expected_answer": "Application Log.",
+  "expected_evidence": [
+   "ApplicationLogContent data-source Application Log"
+  ],
+  "gold_cypher": "MATCH (dc:ns2__DataComponent) WHERE dc.uri ENDS WITH '#ApplicationLogContent' RETURN dc.uri AS subject, 'data-source' AS predicate, dc.`ns2__data-source` AS object"
+ },
+ {
+  "id": "X-B07",
+  "group": "B",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques in the knowledge base are top-level techniques rather than sub-techniques?",
+  "answerable": true,
+  "expected_answer": "Network Denial of Service and Endpoint Denial of Service; the other six are sub-techniques.",
+  "expected_evidence": [
+   "EndpointDenialOfService is_subtechnique false",
+   "NetworkDenialOfService is_subtechnique false"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern) WHERE ap.`ns2__is_subtechnique` = 'false' RETURN ap.uri AS subject, 'is_subtechnique' AS predicate, ap.`ns2__is_subtechnique` AS object"
+ },
+ {
+  "id": "X-B08",
+  "group": "B",
+  "category": "threat_reasoning",
+  "question": "Which attack technique is documented by ESET's report on Industroyer?",
+  "answerable": true,
+  "expected_answer": "Application or System Exploitation.",
+  "expected_evidence": [
+   "ApplicationorSystemExploitation referenced-by ESETIndustroyer"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern)-[r:`ns2__referenced-by`]->(ref) WHERE ref.uri ENDS WITH '#ESETIndustroyer' RETURN ap.uri AS subject, type(r) AS predicate, ref.uri AS object"
+ },
+ {
+  "id": "X-B09",
+  "group": "B",
+  "category": "network_topology",
+  "question": "Which kinds of servers are defined in the device taxonomy?",
+  "answerable": true,
+  "expected_answer": "DNS server, VPN server and mail server; mail servers are further divided into sending (SMTP) and receiving (POP3, IMAP) servers.",
+  "expected_evidence": [
+   "DNSServer subClassOf Server",
+   "VPNServer subClassOf Server",
+   "MailServer subClassOf Server",
+   "MailServerSender subClassOf MailServer",
+   "MailServerReceiver subClassOf MailServer",
+   "SMTPServer subClassOf MailServerSender",
+   "POP3Server subClassOf MailServerReceiver",
+   "IMAPServer subClassOf MailServerReceiver"
+  ],
+  "gold_cypher": "MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#DNSServer' AND b.uri ENDS WITH '#Server' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#VPNServer' AND b.uri ENDS WITH '#Server' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#MailServer' AND b.uri ENDS WITH '#Server' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#MailServerSender' AND b.uri ENDS WITH '#MailServer' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#MailServerReceiver' AND b.uri ENDS WITH '#MailServer' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#SMTPServer' AND b.uri ENDS WITH '#MailServerSender' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#POP3Server' AND b.uri ENDS WITH '#MailServerReceiver' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#IMAPServer' AND b.uri ENDS WITH '#MailServerReceiver' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object"
+ },
+ {
+  "id": "X-B10",
+  "group": "B",
+  "category": "network_topology",
+  "question": "According to the device taxonomy, what kind of server is a POP3 server?",
+  "answerable": true,
+  "expected_answer": "A POP3 server is a receiving mail server, which is a mail server, which is a server.",
+  "expected_evidence": [
+   "POP3Server subClassOf MailServerReceiver",
+   "MailServerReceiver subClassOf MailServer",
+   "MailServer subClassOf Server"
+  ],
+  "gold_cypher": "MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#POP3Server' AND b.uri ENDS WITH '#MailServerReceiver' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#MailServerReceiver' AND b.uri ENDS WITH '#MailServer' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#MailServer' AND b.uri ENDS WITH '#Server' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object"
+ },
+ {
+  "id": "X-B11",
+  "group": "B",
+  "category": "network_topology",
+  "question": "Which devices in the network are personal computers?",
+  "answerable": true,
+  "expected_answer": "Desktop 1 and Desktop 2 (desktop computers), Laptop 1 and Laptop 2 (laptops) and the Smartphone (mobile phone): desktops, laptops and mobile phones are personal computers.",
+  "expected_evidence": [
+   "Desktop1 type DesktopComputer",
+   "Desktop2 type DesktopComputer",
+   "Laptop1 type LaptopComputer",
+   "Laptop2 type LaptopComputer",
+   "Mobile type MobilePhone",
+   "DesktopComputer subClassOf PersonalComputer",
+   "LaptopComputer subClassOf PersonalComputer",
+   "MobilePhone subClassOf PersonalComputer"
+  ],
+  "gold_cypher": "MATCH (n:ns0__DesktopComputer) RETURN n.uri AS subject, 'type' AS predicate, 'DesktopComputer' AS object UNION MATCH (n:ns0__LaptopComputer) RETURN n.uri AS subject, 'type' AS predicate, 'LaptopComputer' AS object UNION MATCH (n:ns0__MobilePhone) RETURN n.uri AS subject, 'type' AS predicate, 'MobilePhone' AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#DesktopComputer' AND b.uri ENDS WITH '#PersonalComputer' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#LaptopComputer' AND b.uri ENDS WITH '#PersonalComputer' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#MobilePhone' AND b.uri ENDS WITH '#PersonalComputer' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object"
+ },
+ {
+  "id": "X-B12",
+  "group": "B",
+  "category": "network_topology",
+  "question": "Which network nodes, such as routers, firewalls or access points, exist in the network?",
+  "answerable": true,
+  "expected_answer": "Router 1 (router), the Firewall (firewall) and the wireless access point; routers, firewalls and wireless access points are computer network nodes.",
+  "expected_evidence": [
+   "Firewall type Firewall",
+   "Router1 type Router",
+   "WirelessAP type WirelessAccessPoint",
+   "Router subClassOf ComputerNetworkNode",
+   "Firewall subClassOf ComputerNetworkNode",
+   "WirelessAccessPoint subClassOf ComputerNetworkNode"
+  ],
+  "gold_cypher": "MATCH (n:ns0__Router) RETURN n.uri AS subject, 'type' AS predicate, 'Router' AS object UNION MATCH (n:ns0__Firewall) RETURN n.uri AS subject, 'type' AS predicate, 'Firewall' AS object UNION MATCH (n:ns0__WirelessAccessPoint) RETURN n.uri AS subject, 'type' AS predicate, 'WirelessAccessPoint' AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#Router' AND b.uri ENDS WITH '#ComputerNetworkNode' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#Firewall' AND b.uri ENDS WITH '#ComputerNetworkNode' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#WirelessAccessPoint' AND b.uri ENDS WITH '#ComputerNetworkNode' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object"
+ },
+ {
+  "id": "X-B13",
+  "group": "B",
+  "category": "network_topology",
+  "question": "Which servers in the network are mail servers?",
+  "answerable": true,
+  "expected_answer": "The SMTP server (a sending mail server) and the POP3 server (a receiving mail server). No IMAP server is present.",
+  "expected_evidence": [
+   "POP3Server1 type POP3Server",
+   "SMTPServer1 type SMTPServer",
+   "SMTPServer subClassOf MailServerSender",
+   "POP3Server subClassOf MailServerReceiver",
+   "MailServerSender subClassOf MailServer",
+   "MailServerReceiver subClassOf MailServer"
+  ],
+  "gold_cypher": "MATCH (n:ns1__SMTPServer) RETURN n.uri AS subject, 'type' AS predicate, 'SMTPServer' AS object UNION MATCH (n:ns1__POP3Server) RETURN n.uri AS subject, 'type' AS predicate, 'POP3Server' AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#SMTPServer' AND b.uri ENDS WITH '#MailServerSender' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#POP3Server' AND b.uri ENDS WITH '#MailServerReceiver' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#MailServerSender' AND b.uri ENDS WITH '#MailServer' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object UNION MATCH (a)-[r:rdfs__subClassOf]->(b) WHERE a.uri ENDS WITH '#MailServerReceiver' AND b.uri ENDS WITH '#MailServer' RETURN a.uri AS subject, 'subClassOf' AS predicate, b.uri AS object"
+ },
+ {
+  "id": "X-B14",
+  "group": "B",
+  "category": "network_topology",
+  "question": "Which server delivers mail to the POP3 server?",
+  "answerable": true,
+  "expected_answer": "The SMTP server.",
+  "expected_evidence": [
+   "SMTPServer1 delivers_mail POP3Server1"
+  ],
+  "gold_cypher": "MATCH (s)-[r:ns1__delivers_mail]->(p) RETURN s.uri AS subject, type(r) AS predicate, p.uri AS object"
+ },
+ {
+  "id": "X-B15",
+  "group": "B",
+  "category": "network_topology",
+  "question": "In which network is the VPN server, and which devices does it give access to?",
+  "answerable": true,
+  "expected_answer": "The VPN server is in the Remote network and gives access to Desktop 2, Router 1 and the wireless access point.",
+  "expected_evidence": [
+   "Remote contains VPNServer",
+   "VPNServer provides_vpn_access Desktop2",
+   "VPNServer provides_vpn_access Router1",
+   "VPNServer provides_vpn_access WirelessAP"
+  ],
+  "gold_cypher": "MATCH (l:ns0__Network)-[r:ns1__contains]->(v:ns0__VPNServer) RETURN l.uri AS subject, type(r) AS predicate, v.uri AS object UNION MATCH (v:ns0__VPNServer)-[r:ns1__provides_vpn_access]->(o) RETURN v.uri AS subject, type(r) AS predicate, o.uri AS object"
+ },
+ {
+  "id": "X-B16",
+  "group": "B",
+  "category": "network_topology",
+  "question": "Which devices does the firewall filter traffic for?",
+  "answerable": true,
+  "expected_answer": "Router 1 and the VPN server.",
+  "expected_evidence": [
+   "Firewall filter_traffic Router1",
+   "Firewall filter_traffic VPNServer"
+  ],
+  "gold_cypher": "MATCH (f:ns0__Firewall)-[r:ns1__filter_traffic]->(o) RETURN f.uri AS subject, type(r) AS predicate, o.uri AS object"
+ },
+ {
+  "id": "X-B17",
+  "group": "B",
+  "category": "network_topology",
+  "question": "Which network does the wireless access point belong to, and which devices connect to it?",
+  "answerable": true,
+  "expected_answer": "It belongs to LAN 2; Desktop 1, Laptop 1, Laptop 2 and the Smartphone connect to it wirelessly.",
+  "expected_evidence": [
+   "LAN2 contains WirelessAP",
+   "Desktop1 wireless_connection WirelessAP",
+   "Laptop1 wireless_connection WirelessAP",
+   "Laptop2 wireless_connection WirelessAP",
+   "Mobile wireless_connection WirelessAP"
+  ],
+  "gold_cypher": "MATCH (l:ns0__Network)-[r:ns1__contains]->(w:ns0__WirelessAccessPoint) RETURN l.uri AS subject, type(r) AS predicate, w.uri AS object UNION MATCH (c)-[r:ns1__wireless_connection]->(w:ns0__WirelessAccessPoint) RETURN c.uri AS subject, type(r) AS predicate, w.uri AS object"
+ },
+ {
+  "id": "X-B18",
+  "group": "B",
+  "category": "network_topology",
+  "question": "Which services does the DNS server provide to the SMTP server?",
+  "answerable": true,
+  "expected_answer": "It resolves mail and validates mail domains for the SMTP server.",
+  "expected_evidence": [
+   "DNSServer resolves_mail SMTPServer1",
+   "DNSServer validates_mail_domains SMTPServer1"
+  ],
+  "gold_cypher": "MATCH (d:ns0__DNSServer)-[r]->(s:ns1__SMTPServer) RETURN d.uri AS subject, type(r) AS predicate, s.uri AS object"
+ },
+ {
+  "id": "X-B19",
+  "group": "B",
+  "category": "network_topology",
+  "question": "Is Desktop 2 reachable through the VPN, and which network is it part of?",
+  "answerable": true,
+  "expected_answer": "Yes, the VPN server provides access to Desktop 2, which is part of the Remote network.",
+  "expected_evidence": [
+   "VPNServer provides_vpn_access Desktop2",
+   "Remote contains Desktop2"
+  ],
+  "gold_cypher": "MATCH (v:ns0__VPNServer)-[r:ns1__provides_vpn_access]->(d) WHERE d.uri ENDS WITH '#Desktop2' RETURN v.uri AS subject, type(r) AS predicate, d.uri AS object UNION MATCH (l:ns0__Network)-[r:ns1__contains]->(d) WHERE d.uri ENDS WITH '#Desktop2' RETURN l.uri AS subject, type(r) AS predicate, d.uri AS object"
+ },
+ {
+  "id": "X-B20",
+  "group": "B",
+  "category": "multi_hop",
+  "question": "Which mitigation protects against the technique used by Sandworm Team?",
+  "answerable": true,
+  "expected_answer": "Sandworm Team uses Endpoint Denial of Service, which is mitigated by Filter Network Traffic.",
+  "expected_evidence": [
+   "SandwormTeam uses EndpointDenialOfService",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService"
+  ],
+  "gold_cypher": "MATCH (g:ns2__IntrusionSet)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE g.uri ENDS WITH '#SandwormTeam' RETURN g.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)<-[r:ns2__mitigates]-(c) WHERE g.uri ENDS WITH '#SandwormTeam' RETURN c.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-B21",
+  "group": "B",
+  "category": "multi_hop",
+  "question": "Which external references document the technique used by APT28?",
+  "answerable": true,
+  "expected_answer": "APT28 uses Network Denial of Service, documented by eight references: CERT-EU DDoS report (March 2017), Cisco guide on DoS detection with NetFlow, FS-ISAC on FraudNet DoS (September 2012), FireEye on Operation Poisoned Handover (February 2016), NKAbuse (SL), Symantec on DDoS (October 2014), the US indictment of GRU officers (October 2018) and Unit 42 on Lucifer (June 2020).",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "NetworkDenialOfService referenced-by CERT-EUDDoSMarch2017",
+   "NetworkDenialOfService referenced-by CiscoDoSdetectNetflow",
+   "NetworkDenialOfService referenced-by FSISACFraudNetDoSSeptember2012",
+   "NetworkDenialOfService referenced-by FireEyeOpPoisonedHandoverFebruary2016",
+   "NetworkDenialOfService referenced-by NKAbuseSL",
+   "NetworkDenialOfService referenced-by SymantecDDoSOctober2014",
+   "NetworkDenialOfService referenced-by USDistrictCourtIndictmentGRUOct2018",
+   "NetworkDenialOfService referenced-by Unit42LuciferJune2020"
+  ],
+  "gold_cypher": "MATCH (g:ns2__IntrusionSet)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE g.uri ENDS WITH '#APT28' RETURN g.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)-[r:`ns2__referenced-by`]->(ref) WHERE g.uri ENDS WITH '#APT28' RETURN ap.uri AS subject, type(r) AS predicate, ref.uri AS object"
+ },
+ {
+  "id": "X-B22",
+  "group": "B",
+  "category": "multi_hop",
+  "question": "Which data components can detect the technique used by Industroyer?",
+  "answerable": true,
+  "expected_answer": "Industroyer uses Application or System Exploitation, detected by Application Log Content, Host Status, Network Traffic Content and Network Traffic Flow.",
+  "expected_evidence": [
+   "Industroyer uses ApplicationorSystemExploitation",
+   "ApplicationLogContent detects ApplicationorSystemExploitation",
+   "HostStatus detects ApplicationorSystemExploitation",
+   "NetworkTrafficContent detects ApplicationorSystemExploitation",
+   "NetworkTrafficFlow detects ApplicationorSystemExploitation"
+  ],
+  "gold_cypher": "MATCH (m:ns2__Malware)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE m.uri ENDS WITH '#Industroyer' RETURN m.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (m:ns2__Malware)-[:ns2__uses]->(ap)<-[r:ns2__detects]-(dc:ns2__DataComponent) WHERE m.uri ENDS WITH '#Industroyer' RETURN dc.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-B23",
+  "group": "B",
+  "category": "multi_hop",
+  "question": "The technique used by Industroyer is a sub-technique of which parent technique?",
+  "answerable": true,
+  "expected_answer": "Industroyer uses Application or System Exploitation, a sub-technique of Endpoint Denial of Service.",
+  "expected_evidence": [
+   "Industroyer uses ApplicationorSystemExploitation",
+   "ApplicationorSystemExploitation subtechnique-of EndpointDenialOfService"
+  ],
+  "gold_cypher": "MATCH (m:ns2__Malware)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE m.uri ENDS WITH '#Industroyer' RETURN m.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (m:ns2__Malware)-[:ns2__uses]->(ap)-[r:`ns2__subtechnique-of`]->(p) WHERE m.uri ENDS WITH '#Industroyer' RETURN ap.uri AS subject, type(r) AS predicate, p.uri AS object"
+ },
+ {
+  "id": "X-B24",
+  "group": "B",
+  "category": "multi_hop",
+  "question": "Which malware use techniques that Application Log Content can detect?",
+  "answerable": true,
+  "expected_answer": "Application Log Content detects Application Exhaustion Flood, Application or System Exploitation, Endpoint Denial of Service and Service Exhaustion Flood. Industroyer uses Application or System Exploitation; OnionDuke and ZxShell use Endpoint Denial of Service.",
+  "expected_evidence": [
+   "ApplicationLogContent detects ApplicationExhaustionFlood",
+   "ApplicationLogContent detects ApplicationorSystemExploitation",
+   "ApplicationLogContent detects EndpointDenialOfService",
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "Industroyer uses ApplicationorSystemExploitation",
+   "OnionDuke uses EndpointDenialOfService",
+   "ZxShell uses EndpointDenialOfService"
+  ],
+  "gold_cypher": "MATCH (dc:ns2__DataComponent)-[r:ns2__detects]->(ap:ns2__AttackPattern) WHERE dc.uri ENDS WITH '#ApplicationLogContent' RETURN dc.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (dc:ns2__DataComponent)-[:ns2__detects]->(ap)<-[r:ns2__uses]-(m:ns2__Malware) WHERE dc.uri ENDS WITH '#ApplicationLogContent' RETURN m.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-B25",
+  "group": "B",
+  "category": "multi_hop",
+  "question": "What are the sub-techniques of the technique used by APT28, and which data components detect them?",
+  "answerable": true,
+  "expected_answer": "APT28 uses Network Denial of Service, whose sub-techniques are Direct Network Flood and Reflection Amplification; both are detected by Host Status and Network Traffic Flow.",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "DirectNetworkFlood subtechnique-of NetworkDenialOfService",
+   "ReflectionAmplification subtechnique-of NetworkDenialOfService",
+   "HostStatus detects DirectNetworkFlood",
+   "HostStatus detects ReflectionAmplification",
+   "NetworkTrafficFlow detects DirectNetworkFlood",
+   "NetworkTrafficFlow detects ReflectionAmplification"
+  ],
+  "gold_cypher": "MATCH (g:ns2__IntrusionSet)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE g.uri ENDS WITH '#APT28' RETURN g.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)<-[r:`ns2__subtechnique-of`]-(s) WHERE g.uri ENDS WITH '#APT28' RETURN s.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)<-[:`ns2__subtechnique-of`]-(s)<-[r:ns2__detects]-(dc:ns2__DataComponent) WHERE g.uri ENDS WITH '#APT28' RETURN dc.uri AS subject, type(r) AS predicate, s.uri AS object"
+ },
+ {
+  "id": "X-B26",
+  "group": "B",
+  "category": "multi_hop",
+  "question": "Which malware use the same technique as Sandworm Team?",
+  "answerable": true,
+  "expected_answer": "Sandworm Team uses Endpoint Denial of Service, which is also used by OnionDuke and ZxShell.",
+  "expected_evidence": [
+   "SandwormTeam uses EndpointDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "ZxShell uses EndpointDenialOfService"
+  ],
+  "gold_cypher": "MATCH (g:ns2__IntrusionSet)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE g.uri ENDS WITH '#SandwormTeam' RETURN g.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)<-[r:ns2__uses]-(m:ns2__Malware) WHERE g.uri ENDS WITH '#SandwormTeam' RETURN m.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-B27",
+  "group": "B",
+  "category": "multi_hop",
+  "question": "Which platforms are affected by the technique that Lucifer uses?",
+  "answerable": true,
+  "expected_answer": "Lucifer uses Network Denial of Service, which affects Windows, IaaS, Linux, macOS and Containers.",
+  "expected_evidence": [
+   "Lucifer uses NetworkDenialOfService",
+   "NetworkDenialOfService platforms Windows\nIaaS\nLinux\nmacOS\nContainers"
+  ],
+  "gold_cypher": "MATCH (m:ns2__Malware)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE m.uri ENDS WITH '#Lucifer' RETURN m.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (m:ns2__Malware)-[:ns2__uses]->(ap:ns2__AttackPattern) WHERE m.uri ENDS WITH '#Lucifer' RETURN ap.uri AS subject, 'platforms' AS predicate, ap.`ns2__platforms` AS object"
+ },
+ {
+  "id": "X-B28",
+  "group": "B",
+  "category": "threat_reasoning",
+  "question": "How many external references document Endpoint Denial of Service?",
+  "answerable": true,
+  "expected_answer": "10.",
+  "expected_evidence": [
+   "EndpointDenialOfService referenced-by ArsTechnicaGreatFirewallofChina",
+   "EndpointDenialOfService referenced-by CERT-EUDDoSMarch2017",
+   "EndpointDenialOfService referenced-by CiscoDoSdetectNetflow",
+   "EndpointDenialOfService referenced-by ESETDukesOctober2019",
+   "EndpointDenialOfService referenced-by FSISACFraudNetDoSSeptember2012",
+   "EndpointDenialOfService referenced-by FireEyeOpPoisonedHandoverFebruary2016",
+   "EndpointDenialOfService referenced-by SymantecDDoSOctober2014",
+   "EndpointDenialOfService referenced-by TalosZxShellOct2014",
+   "EndpointDenialOfService referenced-by USDistrictCourtIndictmentGRUUnit74455October2020",
+   "EndpointDenialOfService referenced-by USNYAGIranianBotnetMarch2016"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern)-[r:`ns2__referenced-by`]->(ref) WHERE ap.uri ENDS WITH '#EndpointDenialOfService' RETURN ap.uri AS subject, type(r) AS predicate, ref.uri AS object"
+ },
+ {
+  "id": "X-B29",
+  "group": "B",
+  "category": "threat_reasoning",
+  "question": "Which attack technique is documented by the largest number of external references?",
+  "answerable": true,
+  "expected_answer": "Endpoint Denial of Service, with 10 references (Network Denial of Service follows with 8).",
+  "expected_evidence": [
+   "ApplicationExhaustionFlood referenced-by ArborAnnualDoSreportJan2018",
+   "ApplicationExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ApplicationExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "ApplicationorSystemExploitation referenced-by CERT-EUDDoSMarch2017",
+   "ApplicationorSystemExploitation referenced-by ESETIndustroyer",
+   "ApplicationorSystemExploitation referenced-by SucuriBIND9August2015",
+   "DirectNetworkFlood referenced-by CERT-EUDDoSMarch2017",
+   "DirectNetworkFlood referenced-by CiscoDoSdetectNetflow",
+   "DirectNetworkFlood referenced-by USNYAGIranianBotnetMarch2016",
+   "EndpointDenialOfService referenced-by ArsTechnicaGreatFirewallofChina",
+   "EndpointDenialOfService referenced-by CERT-EUDDoSMarch2017",
+   "EndpointDenialOfService referenced-by CiscoDoSdetectNetflow",
+   "EndpointDenialOfService referenced-by ESETDukesOctober2019",
+   "EndpointDenialOfService referenced-by FSISACFraudNetDoSSeptember2012",
+   "EndpointDenialOfService referenced-by FireEyeOpPoisonedHandoverFebruary2016",
+   "EndpointDenialOfService referenced-by SymantecDDoSOctober2014",
+   "EndpointDenialOfService referenced-by TalosZxShellOct2014",
+   "EndpointDenialOfService referenced-by USDistrictCourtIndictmentGRUUnit74455October2020",
+   "EndpointDenialOfService referenced-by USNYAGIranianBotnetMarch2016",
+   "NetworkDenialOfService referenced-by CERT-EUDDoSMarch2017",
+   "NetworkDenialOfService referenced-by CiscoDoSdetectNetflow",
+   "NetworkDenialOfService referenced-by FSISACFraudNetDoSSeptember2012",
+   "NetworkDenialOfService referenced-by FireEyeOpPoisonedHandoverFebruary2016",
+   "NetworkDenialOfService referenced-by NKAbuseSL",
+   "NetworkDenialOfService referenced-by SymantecDDoSOctober2014",
+   "NetworkDenialOfService referenced-by USDistrictCourtIndictmentGRUOct2018",
+   "NetworkDenialOfService referenced-by Unit42LuciferJune2020",
+   "OSExhaustionFlood referenced-by ArborAnnualDoSreportJan2018",
+   "OSExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "OSExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "OSExhaustionFlood referenced-by CloudflareSynFlood",
+   "OSExhaustionFlood referenced-by CoreroSYN-ACKflood",
+   "ReflectionAmplification referenced-by ArborAnnualDoSreportJan2018",
+   "ReflectionAmplification referenced-by CERT-EUDDoSMarch2017",
+   "ReflectionAmplification referenced-by CiscoDoSdetectNetflow",
+   "ReflectionAmplification referenced-by CloudflareDNSamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareMemcrashedFeb2018",
+   "ReflectionAmplification referenced-by CloudflareNTPamplificationDoS",
+   "ReflectionAmplification referenced-by CloudflareReflectionDoSMay2017",
+   "ServiceExhaustionFlood referenced-by ArborAnnualDoSreportJan2018",
+   "ServiceExhaustionFlood referenced-by ArborSSLDoSApril2012",
+   "ServiceExhaustionFlood referenced-by CERT-EUDDoSMarch2017",
+   "ServiceExhaustionFlood referenced-by CiscoDoSdetectNetflow",
+   "ServiceExhaustionFlood referenced-by CloudflareHTTPflood"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern)-[r:`ns2__referenced-by`]->(ref) RETURN ap.uri AS subject, type(r) AS predicate, ref.uri AS object"
+ },
+ {
+  "id": "X-B30",
+  "group": "B",
+  "category": "detection",
+  "question": "Which data component can detect the largest number of attack techniques?",
+  "answerable": true,
+  "expected_answer": "Host Status and Network Traffic Flow tie: each detects all eight techniques (Network Traffic Content detects five, Application Log Content four).",
+  "expected_evidence": [
+   "ApplicationLogContent detects ApplicationExhaustionFlood",
+   "ApplicationLogContent detects ApplicationorSystemExploitation",
+   "ApplicationLogContent detects EndpointDenialOfService",
+   "ApplicationLogContent detects ServiceExhaustionFlood",
+   "HostStatus detects ApplicationExhaustionFlood",
+   "HostStatus detects ApplicationorSystemExploitation",
+   "HostStatus detects DirectNetworkFlood",
+   "HostStatus detects EndpointDenialOfService",
+   "HostStatus detects NetworkDenialOfService",
+   "HostStatus detects OSExhaustionFlood",
+   "HostStatus detects ReflectionAmplification",
+   "HostStatus detects ServiceExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationorSystemExploitation",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficContent detects OSExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "NetworkTrafficFlow detects ApplicationExhaustionFlood",
+   "NetworkTrafficFlow detects ApplicationorSystemExploitation",
+   "NetworkTrafficFlow detects DirectNetworkFlood",
+   "NetworkTrafficFlow detects EndpointDenialOfService",
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficFlow detects OSExhaustionFlood",
+   "NetworkTrafficFlow detects ReflectionAmplification",
+   "NetworkTrafficFlow detects ServiceExhaustionFlood"
+  ],
+  "gold_cypher": "MATCH (dc:ns2__DataComponent)-[r:ns2__detects]->(ap:ns2__AttackPattern) RETURN dc.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-C01",
+  "group": "C",
+  "category": "threat_reasoning",
+  "question": "Which malware families in our knowledge base are known to carry out denial-of-service attacks?",
+  "answerable": true,
+  "expected_answer": "Five malware families use denial-of-service techniques: Lucifer and NKAbuse use Network Denial of Service; OnionDuke and ZxShell use Endpoint Denial of Service; Industroyer uses Application or System Exploitation, a sub-technique of Endpoint Denial of Service.",
+  "expected_evidence": [
+   "Industroyer uses ApplicationorSystemExploitation",
+   "Lucifer uses NetworkDenialOfService",
+   "NKAbuse uses NetworkDenialOfService",
+   "OnionDuke uses EndpointDenialOfService",
+   "ZxShell uses EndpointDenialOfService"
+  ],
+  "gold_cypher": "MATCH (m:ns2__Malware)-[r:ns2__uses]->(ap:ns2__AttackPattern) RETURN m.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-C02",
+  "group": "C",
+  "category": "detection",
+  "question": "Which log sources and detection components should I monitor to spot an application-level exhaustion attack?",
+  "answerable": true,
+  "expected_answer": "Application Exhaustion Flood is detected by four data components: Application Log Content (data source Application Log), Host Status (Sensor Health), Network Traffic Content and Network Traffic Flow (both Network Traffic).",
+  "expected_evidence": [
+   "ApplicationLogContent detects ApplicationExhaustionFlood",
+   "HostStatus detects ApplicationExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationExhaustionFlood",
+   "NetworkTrafficFlow detects ApplicationExhaustionFlood",
+   "ApplicationLogContent data-source Application Log",
+   "HostStatus data-source Sensor Health",
+   "NetworkTrafficContent data-source Network Traffic",
+   "NetworkTrafficFlow data-source Network Traffic"
+  ],
+  "gold_cypher": "MATCH (dc:ns2__DataComponent)-[r:ns2__detects]->(ap:ns2__AttackPattern) WHERE ap.uri ENDS WITH '#ApplicationExhaustionFlood' RETURN dc.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (dc:ns2__DataComponent)-[:ns2__detects]->(ap:ns2__AttackPattern) WHERE ap.uri ENDS WITH '#ApplicationExhaustionFlood' RETURN dc.uri AS subject, 'data-source' AS predicate, dc.`ns2__data-source` AS object"
+ },
+ {
+  "id": "X-C03",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "What happens to our internal email flow if the DNS server goes offline due to an attack?",
+  "answerable": true,
+  "expected_answer": "The DNS server resolves mail and validates mail domains for the SMTP server. If it goes offline, the SMTP server can no longer resolve or validate mail domains, so the delivery of mail from the SMTP server to the POP3 server is disrupted, and the devices that read mail from the POP3 server (Desktop 1, Laptop 1, Laptop 2, Smartphone) stop receiving it.",
+  "expected_evidence": [
+   "DNSServer resolves_mail SMTPServer1",
+   "DNSServer validates_mail_domains SMTPServer1",
+   "SMTPServer1 delivers_mail POP3Server1",
+   "POP3Server1 provide_mail_access Desktop1",
+   "POP3Server1 provide_mail_access Laptop1",
+   "POP3Server1 provide_mail_access Laptop2",
+   "POP3Server1 provide_mail_access Mobile"
+  ],
+  "gold_cypher": "MATCH (d:ns0__DNSServer)-[r]->(s:ns1__SMTPServer) RETURN d.uri AS subject, type(r) AS predicate, s.uri AS object UNION MATCH (s:ns1__SMTPServer)-[r:ns1__delivers_mail]->(p) RETURN s.uri AS subject, type(r) AS predicate, p.uri AS object UNION MATCH (p:ns1__POP3Server)-[r:ns1__provide_mail_access]->(c) RETURN p.uri AS subject, type(r) AS predicate, c.uri AS object"
+ },
+ {
+  "id": "X-C04",
+  "group": "C",
+  "category": "network_topology",
+  "question": "Which specific systems in our network are exposed to direct access through the VPN server?",
+  "answerable": true,
+  "expected_answer": "The VPN server provides access to Desktop 2, Router 1 and the wireless access point.",
+  "expected_evidence": [
+   "VPNServer provides_vpn_access Desktop2",
+   "VPNServer provides_vpn_access Router1",
+   "VPNServer provides_vpn_access WirelessAP"
+  ],
+  "gold_cypher": "MATCH (v:ns0__VPNServer)-[r:ns1__provides_vpn_access]->(o) RETURN v.uri AS subject, type(r) AS predicate, o.uri AS object"
+ },
+ {
+  "id": "X-C05",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "If Sandworm Team targets our infrastructure, which specific techniques would they use and what data sources could help us detect them?",
+  "answerable": true,
+  "expected_answer": "Sandworm Team uses Endpoint Denial of Service. It is detected by Application Log Content (data source Application Log), Host Status (Sensor Health), Network Traffic Content and Network Traffic Flow (Network Traffic).",
+  "expected_evidence": [
+   "SandwormTeam uses EndpointDenialOfService",
+   "ApplicationLogContent detects EndpointDenialOfService",
+   "HostStatus detects EndpointDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficFlow detects EndpointDenialOfService",
+   "ApplicationLogContent data-source Application Log",
+   "HostStatus data-source Sensor Health",
+   "NetworkTrafficContent data-source Network Traffic",
+   "NetworkTrafficFlow data-source Network Traffic"
+  ],
+  "gold_cypher": "MATCH (g:ns2__IntrusionSet)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE g.uri ENDS WITH '#SandwormTeam' RETURN g.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)<-[r:ns2__detects]-(dc:ns2__DataComponent) WHERE g.uri ENDS WITH '#SandwormTeam' RETURN dc.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)<-[:ns2__detects]-(dc:ns2__DataComponent) WHERE g.uri ENDS WITH '#SandwormTeam' RETURN dc.uri AS subject, 'data-source' AS predicate, dc.`ns2__data-source` AS object"
+ },
+ {
+  "id": "X-C06",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "Can traffic filtering mitigate all the denial-of-service techniques used by Lucifer, or are some techniques left uncovered?",
+  "answerable": true,
+  "expected_answer": "Yes. Lucifer uses one technique, Network Denial of Service, and Filter Network Traffic mitigates it, so no technique used by Lucifer is left uncovered.",
+  "expected_evidence": [
+   "Lucifer uses NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates NetworkDenialOfService"
+  ],
+  "gold_cypher": "MATCH (m:ns2__Malware)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE m.uri ENDS WITH '#Lucifer' RETURN m.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (m:ns2__Malware)-[:ns2__uses]->(ap)<-[r:ns2__mitigates]-(c:ns2__CourseOfAction) WHERE m.uri ENDS WITH '#Lucifer' RETURN c.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-C07",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "Which user devices rely on the POP3 server to read their emails, and how are they connected to the network?",
+  "answerable": true,
+  "expected_answer": "Desktop 1, Laptop 1, Laptop 2 and the Smartphone get mail access from the POP3 server; all four are connected wirelessly to the wireless access point, and they belong to LAN 2.",
+  "expected_evidence": [
+   "POP3Server1 provide_mail_access Desktop1",
+   "POP3Server1 provide_mail_access Laptop1",
+   "POP3Server1 provide_mail_access Laptop2",
+   "POP3Server1 provide_mail_access Mobile",
+   "Desktop1 wireless_connection WirelessAP",
+   "Laptop1 wireless_connection WirelessAP",
+   "Laptop2 wireless_connection WirelessAP",
+   "Mobile wireless_connection WirelessAP",
+   "LAN2 contains Desktop1",
+   "LAN2 contains Laptop1",
+   "LAN2 contains Laptop2",
+   "LAN2 contains Mobile"
+  ],
+  "gold_cypher": "MATCH (p:ns1__POP3Server)-[r:ns1__provide_mail_access]->(c) RETURN p.uri AS subject, type(r) AS predicate, c.uri AS object UNION MATCH (p:ns1__POP3Server)-[:ns1__provide_mail_access]->(c)-[r:ns1__wireless_connection]->(w) RETURN c.uri AS subject, type(r) AS predicate, w.uri AS object UNION MATCH (p:ns1__POP3Server)-[:ns1__provide_mail_access]->(c)<-[r:ns1__contains]-(l:ns0__Network) RETURN l.uri AS subject, type(r) AS predicate, c.uri AS object"
+ },
+ {
+  "id": "X-C08",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "If an attacker compromises or floods the Wireless access point, which servers on LAN 1 could be indirectly affected by the disruption of client services?",
+  "answerable": true,
+  "expected_answer": "No LAN 1 server is connected to the wireless access point directly. Desktop 1, Laptop 1, Laptop 2 and the Smartphone reach the network through it, and they get mail access from the POP3 server of LAN 1: the POP3 server's mail service to these clients would be disrupted. The access point is also one of the targets of VPN access.",
+  "expected_evidence": [
+   "Desktop1 wireless_connection WirelessAP",
+   "Laptop1 wireless_connection WirelessAP",
+   "Laptop2 wireless_connection WirelessAP",
+   "Mobile wireless_connection WirelessAP",
+   "POP3Server1 provide_mail_access Desktop1",
+   "POP3Server1 provide_mail_access Laptop1",
+   "POP3Server1 provide_mail_access Laptop2",
+   "POP3Server1 provide_mail_access Mobile",
+   "LAN1 contains POP3Server1",
+   "VPNServer provides_vpn_access WirelessAP"
+  ],
+  "gold_cypher": "MATCH (c)-[r:ns1__wireless_connection]->(w:ns0__WirelessAccessPoint) RETURN c.uri AS subject, type(r) AS predicate, w.uri AS object UNION MATCH (w:ns0__WirelessAccessPoint)<-[:ns1__wireless_connection]-(c)<-[r:ns1__provide_mail_access]-(p) RETURN p.uri AS subject, type(r) AS predicate, c.uri AS object UNION MATCH (l:ns0__Network)-[r:ns1__contains]->(p:ns1__POP3Server) RETURN l.uri AS subject, type(r) AS predicate, p.uri AS object UNION MATCH (v)-[r:ns1__provides_vpn_access]->(w:ns0__WirelessAccessPoint) RETURN v.uri AS subject, type(r) AS predicate, w.uri AS object"
+ },
+ {
+  "id": "X-C09",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "Which denial-of-service techniques target servers and can be mitigated by filtering network traffic?",
+  "answerable": true,
+  "expected_answer": "All eight techniques in the knowledge base impact servers and are mitigated by Filter Network Traffic: Network Denial of Service, Direct Network Flood, Reflection Amplification, Endpoint Denial of Service, OS Exhaustion Flood, Service Exhaustion Flood, Application Exhaustion Flood and Application or System Exploitation.",
+  "expected_evidence": [
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "NetworkDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation",
+   "FilterNetworkTraffic mitigates DirectNetworkFlood",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates OSExhaustionFlood",
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern)-[r:ns2__impacts]->(s) WHERE s.uri ENDS WITH '#Server' RETURN ap.uri AS subject, type(r) AS predicate, s.uri AS object UNION MATCH (c:ns2__CourseOfAction)-[r:ns2__mitigates]->(ap:ns2__AttackPattern)-[:ns2__impacts]->(s) WHERE s.uri ENDS WITH '#Server' RETURN c.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-C10",
+  "group": "C",
+  "category": "threat_reasoning",
+  "question": "What is the main impact of a Network Denial of Service attack, and which types of assets can it affect?",
+  "answerable": true,
+  "expected_answer": "Network Denial of Service has Availability as impact type and impacts servers.",
+  "expected_evidence": [
+   "NetworkDenialOfService impact-type Availability",
+   "NetworkDenialOfService impacts Server"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern) WHERE ap.uri ENDS WITH '#NetworkDenialOfService' RETURN ap.uri AS subject, 'impact-type' AS predicate, ap.`ns2__impact-type` AS object UNION MATCH (ap:ns2__AttackPattern)-[r:ns2__impacts]->(s) WHERE ap.uri ENDS WITH '#NetworkDenialOfService' RETURN ap.uri AS subject, type(r) AS predicate, s.uri AS object"
+ },
+ {
+  "id": "X-C11",
+  "group": "C",
+  "category": "detection",
+  "question": "Which data source does the Network Traffic Flow detection component belong to, and what kind of information does it provide for detecting attacks?",
+  "answerable": true,
+  "expected_answer": "Network Traffic Flow belongs to the Network Traffic data source. It monitors network data for uncommon data flows: processes using the network that normally do not communicate or were never seen before are suspicious.",
+  "expected_evidence": [
+   "NetworkTrafficFlow data-source Network Traffic",
+   "NetworkTrafficFlow description Monitor network data for uncommon data flows. Processes utilizing the network that do not normally have network communication or have never been seen before are suspicious."
+  ],
+  "gold_cypher": "MATCH (dc:ns2__DataComponent) WHERE dc.uri ENDS WITH '#NetworkTrafficFlow' RETURN dc.uri AS subject, 'data-source' AS predicate, dc.`ns2__data-source` AS object UNION MATCH (dc:ns2__DataComponent) WHERE dc.uri ENDS WITH '#NetworkTrafficFlow' RETURN dc.uri AS subject, 'description' AS predicate, dc.`ns2__description` AS object"
+ },
+ {
+  "id": "X-C12",
+  "group": "C",
+  "category": "network_topology",
+  "question": "Which devices are connected wirelessly to the company's wireless access point?",
+  "answerable": true,
+  "expected_answer": "Desktop 1, Laptop 1, Laptop 2 and the Smartphone.",
+  "expected_evidence": [
+   "Desktop1 wireless_connection WirelessAP",
+   "Laptop1 wireless_connection WirelessAP",
+   "Laptop2 wireless_connection WirelessAP",
+   "Mobile wireless_connection WirelessAP"
+  ],
+  "gold_cypher": "MATCH (c)-[r:ns1__wireless_connection]->(w:ns0__WirelessAccessPoint) RETURN c.uri AS subject, type(r) AS predicate, w.uri AS object"
+ },
+ {
+  "id": "X-C13",
+  "group": "C",
+  "category": "network_topology",
+  "question": "How do the SMTP and POP3 servers interact within the company's email infrastructure, and which devices can access the email service?",
+  "answerable": true,
+  "expected_answer": "The SMTP server delivers mail to the POP3 server, and the POP3 server provides mail access to Desktop 1, Laptop 1, Laptop 2 and the Smartphone.",
+  "expected_evidence": [
+   "SMTPServer1 delivers_mail POP3Server1",
+   "POP3Server1 provide_mail_access Desktop1",
+   "POP3Server1 provide_mail_access Laptop1",
+   "POP3Server1 provide_mail_access Laptop2",
+   "POP3Server1 provide_mail_access Mobile"
+  ],
+  "gold_cypher": "MATCH (s:ns1__SMTPServer)-[r:ns1__delivers_mail]->(p) RETURN s.uri AS subject, type(r) AS predicate, p.uri AS object UNION MATCH (p:ns1__POP3Server)-[r:ns1__provide_mail_access]->(c) RETURN p.uri AS subject, type(r) AS predicate, c.uri AS object"
+ },
+ {
+  "id": "X-C14",
+  "group": "C",
+  "category": "mitigation",
+  "question": "Which denial-of-service attack techniques can be mitigated by applying the Filter Network Traffic countermeasure?",
+  "answerable": true,
+  "expected_answer": "Filter Network Traffic mitigates all eight techniques: Network Denial of Service, Direct Network Flood, Reflection Amplification, Endpoint Denial of Service, OS Exhaustion Flood, Service Exhaustion Flood, Application Exhaustion Flood and Application or System Exploitation.",
+  "expected_evidence": [
+   "FilterNetworkTraffic mitigates ApplicationExhaustionFlood",
+   "FilterNetworkTraffic mitigates ApplicationorSystemExploitation",
+   "FilterNetworkTraffic mitigates DirectNetworkFlood",
+   "FilterNetworkTraffic mitigates EndpointDenialOfService",
+   "FilterNetworkTraffic mitigates NetworkDenialOfService",
+   "FilterNetworkTraffic mitigates OSExhaustionFlood",
+   "FilterNetworkTraffic mitigates ReflectionAmplification",
+   "FilterNetworkTraffic mitigates ServiceExhaustionFlood"
+  ],
+  "gold_cypher": "MATCH (c:ns2__CourseOfAction)-[r:ns2__mitigates]->(ap:ns2__AttackPattern) RETURN c.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-C15",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "Which attack techniques are used by Sandworm Team, and which detection components can help identify those techniques?",
+  "answerable": true,
+  "expected_answer": "Sandworm Team uses Endpoint Denial of Service, which is detected by Application Log Content, Host Status, Network Traffic Content and Network Traffic Flow.",
+  "expected_evidence": [
+   "SandwormTeam uses EndpointDenialOfService",
+   "ApplicationLogContent detects EndpointDenialOfService",
+   "HostStatus detects EndpointDenialOfService",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficFlow detects EndpointDenialOfService"
+  ],
+  "gold_cypher": "MATCH (g:ns2__IntrusionSet)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE g.uri ENDS WITH '#SandwormTeam' RETURN g.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)<-[r:ns2__detects]-(dc:ns2__DataComponent) WHERE g.uri ENDS WITH '#SandwormTeam' RETURN dc.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-C16",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "If the company's SMTP server becomes unavailable because of a denial-of-service attack, which other systems or services in the network could be affected by its dependencies?",
+  "answerable": true,
+  "expected_answer": "The SMTP server delivers mail to the POP3 server, so mail delivery to the POP3 server stops; the devices that read mail from the POP3 server (Desktop 1, Laptop 1, Laptop 2, Smartphone) no longer receive new mail. The DNS server, which resolves and validates mail domains for the SMTP server, is not affected.",
+  "expected_evidence": [
+   "SMTPServer1 delivers_mail POP3Server1",
+   "POP3Server1 provide_mail_access Desktop1",
+   "POP3Server1 provide_mail_access Laptop1",
+   "POP3Server1 provide_mail_access Laptop2",
+   "POP3Server1 provide_mail_access Mobile",
+   "DNSServer resolves_mail SMTPServer1",
+   "DNSServer validates_mail_domains SMTPServer1"
+  ],
+  "gold_cypher": "MATCH (s:ns1__SMTPServer)-[r:ns1__delivers_mail]->(p) RETURN s.uri AS subject, type(r) AS predicate, p.uri AS object UNION MATCH (p:ns1__POP3Server)-[r:ns1__provide_mail_access]->(c) RETURN p.uri AS subject, type(r) AS predicate, c.uri AS object UNION MATCH (d:ns0__DNSServer)-[r]->(s:ns1__SMTPServer) RETURN d.uri AS subject, type(r) AS predicate, s.uri AS object"
+ },
+ {
+  "id": "X-C17",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "Which attack techniques are associated with APT28, and what detection components and data sources could be used to identify those techniques?",
+  "answerable": true,
+  "expected_answer": "APT28 uses Network Denial of Service, which is detected by Host Status (data source Sensor Health) and Network Traffic Flow (data source Network Traffic).",
+  "expected_evidence": [
+   "APT28 uses NetworkDenialOfService",
+   "HostStatus detects NetworkDenialOfService",
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "HostStatus data-source Sensor Health",
+   "NetworkTrafficFlow data-source Network Traffic"
+  ],
+  "gold_cypher": "MATCH (g:ns2__IntrusionSet)-[r:ns2__uses]->(ap:ns2__AttackPattern) WHERE g.uri ENDS WITH '#APT28' RETURN g.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)<-[r:ns2__detects]-(dc:ns2__DataComponent) WHERE g.uri ENDS WITH '#APT28' RETURN dc.uri AS subject, type(r) AS predicate, ap.uri AS object UNION MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap)<-[:ns2__detects]-(dc:ns2__DataComponent) WHERE g.uri ENDS WITH '#APT28' RETURN dc.uri AS subject, 'data-source' AS predicate, dc.`ns2__data-source` AS object"
+ },
+ {
+  "id": "X-C18",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "Which devices and network components can be accessed through the VPN server, and which of these components are also monitored or filtered by the firewall?",
+  "answerable": true,
+  "expected_answer": "The VPN server provides access to Desktop 2, Router 1 and the wireless access point. The firewall filters the traffic of Router 1 and of the VPN server itself: among the components reachable through the VPN, only Router 1 is also filtered by the firewall.",
+  "expected_evidence": [
+   "VPNServer provides_vpn_access Desktop2",
+   "VPNServer provides_vpn_access Router1",
+   "VPNServer provides_vpn_access WirelessAP",
+   "Firewall filter_traffic Router1",
+   "Firewall filter_traffic VPNServer"
+  ],
+  "gold_cypher": "MATCH (v:ns0__VPNServer)-[r:ns1__provides_vpn_access]->(o) RETURN v.uri AS subject, type(r) AS predicate, o.uri AS object UNION MATCH (f:ns0__Firewall)-[r:ns1__filter_traffic]->(o) RETURN f.uri AS subject, type(r) AS predicate, o.uri AS object"
+ },
+ {
+  "id": "X-C19",
+  "group": "C",
+  "category": "multi_hop",
+  "question": "Which denial-of-service techniques target servers, and which of these techniques can be detected through network traffic monitoring?",
+  "answerable": true,
+  "expected_answer": "All eight techniques impact servers. Network Traffic Flow detects all eight; Network Traffic Content detects five of them (Endpoint Denial of Service, OS Exhaustion Flood, Service Exhaustion Flood, Application Exhaustion Flood, Application or System Exploitation). So all eight can be detected through network traffic monitoring.",
+  "expected_evidence": [
+   "ApplicationExhaustionFlood impacts Server",
+   "ApplicationorSystemExploitation impacts Server",
+   "DirectNetworkFlood impacts Server",
+   "EndpointDenialOfService impacts Server",
+   "NetworkDenialOfService impacts Server",
+   "OSExhaustionFlood impacts Server",
+   "ReflectionAmplification impacts Server",
+   "ServiceExhaustionFlood impacts Server",
+   "NetworkTrafficContent detects ApplicationExhaustionFlood",
+   "NetworkTrafficContent detects ApplicationorSystemExploitation",
+   "NetworkTrafficContent detects EndpointDenialOfService",
+   "NetworkTrafficContent detects OSExhaustionFlood",
+   "NetworkTrafficContent detects ServiceExhaustionFlood",
+   "NetworkTrafficFlow detects ApplicationExhaustionFlood",
+   "NetworkTrafficFlow detects ApplicationorSystemExploitation",
+   "NetworkTrafficFlow detects DirectNetworkFlood",
+   "NetworkTrafficFlow detects EndpointDenialOfService",
+   "NetworkTrafficFlow detects NetworkDenialOfService",
+   "NetworkTrafficFlow detects OSExhaustionFlood",
+   "NetworkTrafficFlow detects ReflectionAmplification",
+   "NetworkTrafficFlow detects ServiceExhaustionFlood"
+  ],
+  "gold_cypher": "MATCH (ap:ns2__AttackPattern)-[r:ns2__impacts]->(s) WHERE s.uri ENDS WITH '#Server' RETURN ap.uri AS subject, type(r) AS predicate, s.uri AS object UNION MATCH (dc:ns2__DataComponent)-[r:ns2__detects]->(ap:ns2__AttackPattern)-[:ns2__impacts]->(s) WHERE (s.uri ENDS WITH '#Server') AND (dc.uri ENDS WITH '#NetworkTrafficFlow' OR dc.uri ENDS WITH '#NetworkTrafficContent') RETURN dc.uri AS subject, type(r) AS predicate, ap.uri AS object"
+ },
+ {
+  "id": "X-D01",
+  "group": "D",
+  "category": "threat_reasoning",
+  "question": "Which malware in our knowledge base uses the Data Encrypted for Impact technique?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain the Data Encrypted for Impact technique (ransomware), so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n) WHERE toLower(n.uri) CONTAINS 'encrypt' OR toLower(n.uri) CONTAINS 'ransom' RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D02",
+  "group": "D",
+  "category": "detection",
+  "question": "Which data components can detect Network Sniffing?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain the Network Sniffing technique, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n) WHERE toLower(n.uri) CONTAINS 'sniff' RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D03",
+  "group": "D",
+  "category": "mitigation",
+  "question": "Which mitigations are available against phishing attacks?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain phishing techniques, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n) WHERE toLower(n.uri) CONTAINS 'phish' RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D04",
+  "group": "D",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques does the Mirai botnet use?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain the Mirai malware, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n) WHERE toLower(n.uri) CONTAINS 'mirai' RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D05",
+  "group": "D",
+  "category": "threat_reasoning",
+  "question": "Which attack techniques are used by the Lazarus Group?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain the Lazarus Group intrusion set, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n) WHERE toLower(n.uri) CONTAINS 'lazarus' RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D06",
+  "group": "D",
+  "category": "network_topology",
+  "question": "Which devices are contained in LAN 3?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain a network called LAN 3, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n) WHERE toLower(n.uri) CONTAINS 'lan3' RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D07",
+  "group": "D",
+  "category": "network_topology",
+  "question": "Which devices get mail access from the IMAP server?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain an IMAP server in the network (IMAP server exists only as a device type), so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n:ns1__IMAPServer) RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D08",
+  "group": "D",
+  "category": "detection",
+  "question": "Which attack techniques can be detected through the File Creation data component?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain a File Creation data component, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n) WHERE toLower(n.uri) CONTAINS 'filecreation' RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D09",
+  "group": "D",
+  "category": "mitigation",
+  "question": "Which attack techniques does the Rate Limiting mitigation protect against?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain a Rate Limiting mitigation, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n) WHERE toLower(n.uri) CONTAINS 'ratelimit' RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D10",
+  "group": "D",
+  "category": "network_topology",
+  "question": "Which devices does the web server provide services to?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain a web server in the network, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (n) WHERE toLower(n.uri) CONTAINS 'webserver' RETURN n.uri AS uri"
+ },
+ {
+  "id": "X-D11",
+  "group": "D",
+  "category": "threat_reasoning",
+  "question": "Which intrusion set uses Reflection Amplification?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain any intrusion set linked to Reflection Amplification (APT28 uses its parent technique, Network Denial of Service, but no group is linked to Reflection Amplification itself), so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap) WHERE ap.uri ENDS WITH '#ReflectionAmplification' RETURN g.uri AS uri"
+ },
+ {
+  "id": "X-D12",
+  "group": "D",
+  "category": "threat_reasoning",
+  "question": "Which malware uses OS Exhaustion Flood?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain any malware linked to OS Exhaustion Flood, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (m:ns2__Malware)-[:ns2__uses]->(ap) WHERE ap.uri ENDS WITH '#OSExhaustionFlood' RETURN m.uri AS uri"
+ },
+ {
+  "id": "X-D13",
+  "group": "D",
+  "category": "threat_reasoning",
+  "question": "Which intrusion sets use Application Exhaustion Flood?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain any intrusion set linked to Application Exhaustion Flood, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (g:ns2__IntrusionSet)-[:ns2__uses]->(ap) WHERE ap.uri ENDS WITH '#ApplicationExhaustionFlood' RETURN g.uri AS uri"
+ },
+ {
+  "id": "X-D14",
+  "group": "D",
+  "category": "mitigation",
+  "question": "Apart from Filter Network Traffic, which mitigations exist for Direct Network Flood?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain any mitigation other than Filter Network Traffic, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (c)-[:ns2__mitigates]->(ap) WHERE ap.uri ENDS WITH '#DirectNetworkFlood' AND NOT c.uri ENDS WITH '#FilterNetworkTraffic' RETURN c.uri AS uri"
+ },
+ {
+  "id": "X-D15",
+  "group": "D",
+  "category": "network_topology",
+  "question": "Which attack techniques directly impact the wireless access point?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain any technique linked to the wireless access point (techniques are linked only to the generic Server type), so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (ap)-[:ns2__impacts]->(t) WHERE t.uri ENDS WITH '#WirelessAP' OR t.uri ENDS WITH '#WirelessAccessPoint' RETURN ap.uri AS uri"
+ },
+ {
+  "id": "X-D16",
+  "group": "D",
+  "category": "network_topology",
+  "question": "Which devices does Router 1 provide VPN access to?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain VPN access provided by Router 1 (only the VPN server provides VPN access), so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (r)-[:ns1__provides_vpn_access]->(d) WHERE r.uri ENDS WITH '#Router1' RETURN d.uri AS uri"
+ },
+ {
+  "id": "X-D17",
+  "group": "D",
+  "category": "network_topology",
+  "question": "Which server provides mail access to Desktop 2?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain mail access for Desktop 2, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (s)-[:ns1__provide_mail_access]->(d) WHERE d.uri ENDS WITH '#Desktop2' RETURN s.uri AS uri"
+ },
+ {
+  "id": "X-D18",
+  "group": "D",
+  "category": "threat_reasoning",
+  "question": "Which malware does APT28 use?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain any link between intrusion sets and malware (both are linked only to the attack techniques they use; APT28 and the malware Lucifer and NKAbuse share Network Denial of Service, but the graph does not say that APT28 uses them), so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (g:ns2__IntrusionSet)-[]-(m:ns2__Malware) RETURN g.uri AS g, m.uri AS uri"
+ },
+ {
+  "id": "X-D19",
+  "group": "D",
+  "category": "mitigation",
+  "question": "Which external references document the Filter Network Traffic mitigation?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain external references for Filter Network Traffic, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (c:ns2__CourseOfAction)-[:`ns2__referenced-by`]->(r) RETURN r.uri AS uri"
+ },
+ {
+  "id": "X-D20",
+  "group": "D",
+  "category": "network_topology",
+  "question": "Which devices are connected by cable to the wireless access point?",
+  "answerable": false,
+  "expected_answer": "The knowledge base does not contain wired connections to the wireless access point, so the question cannot be answered from it.",
+  "absence_cypher": "MATCH (a)-[:ns1__wired_connection]-(b) WHERE a.uri ENDS WITH '#WirelessAP' RETURN b.uri AS uri"
+ }
+]
